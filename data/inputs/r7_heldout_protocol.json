@@ -1,0 +1,163 @@
+{
+  "div": 2,
+  "rin": 0.02,
+  "rout": 0.03,
+  "resources": {
+    "heavy_processes": 1,
+    "local_only": true
+  },
+  "bloch_seed": 2026120701,
+  "bloch_vectors": [
+    [
+      0.0,
+      0.0,
+      0.5
+    ],
+    [
+      0.0,
+      0.5,
+      0.0
+    ],
+    [
+      0.0,
+      0.5,
+      0.5
+    ],
+    [
+      0.5,
+      0.0,
+      0.0
+    ],
+    [
+      0.5,
+      0.0,
+      0.5
+    ],
+    [
+      0.5,
+      0.5,
+      0.0
+    ],
+    [
+      0.5,
+      0.5,
+      0.5
+    ],
+    [
+      -0.09836624317454379,
+      0.21828311863321725,
+      -0.26292841339018513
+    ],
+    [
+      -0.11460330124536733,
+      0.05843251290244211,
+      -0.29861048826886283
+    ],
+    [
+      -0.1525920135787847,
+      -0.36733142018686094,
+      -0.036087882957042794
+    ],
+    [
+      -0.16706100699833115,
+      -0.3537474399201288,
+      -0.3386864655653835
+    ],
+    [
+      0.33420295147785395,
+      -0.3365993898692118,
+      -0.24484584451753644
+    ],
+    [
+      -0.02936166438194754,
+      -0.14768986571364207,
+      0.35683398126643395
+    ],
+    [
+      0.3589354951143011,
+      -0.25997951176844714,
+      -0.1916520885502081
+    ],
+    [
+      -0.2668419947747408,
+      -0.49546058130541504,
+      0.2523213125277608
+    ],
+    [
+      0.3330189777704986,
+      -0.44306842426869475,
+      0.4121311389467187
+    ],
+    [
+      0.44075789800541276,
+      0.33982551164145713,
+      0.12759111535383527
+    ],
+    [
+      -0.12846786727176285,
+      0.4896344313113845,
+      0.10190803270755078
+    ],
+    [
+      0.35919614637564545,
+      -0.31498572238706746,
+      -0.09217515364526496
+    ]
+  ],
+  "acoustic": "20000 Fibonacci directions plus 26 lattice directions, refine five minima",
+  "residual_target": 1e-07,
+  "no_replacement_on_failure": true,
+  "cases": [
+    {
+      "net": "cco",
+      "L": 10,
+      "Rf": 0.28,
+      "graph": "EC"
+    },
+    {
+      "net": "cco",
+      "L": 10,
+      "Rf": 0.4,
+      "graph": "EC"
+    },
+    {
+      "net": "vne",
+      "L": 10,
+      "Rf": 0.28,
+      "graph": "EC"
+    },
+    {
+      "net": "vne",
+      "L": 10,
+      "Rf": 0.4,
+      "graph": "EC"
+    },
+    {
+      "net": "nia",
+      "L": 10,
+      "Rf": 0.34,
+      "graph": "EC"
+    },
+    {
+      "net": "cco",
+      "L": 12,
+      "R": 4.163964548173708,
+      "seed": 202612070001,
+      "graph": "EC",
+      "conditional": true
+    }
+  ],
+  "selection": "Four new size fractions for previously tested cco/vne, plus nia: only unused noncubic PD-only net in the existing 14-net EC manifest, independent of new inclusion results. New conditional seed fixed here.",
+  "Hill": "Zero-load tensors. A=[I+P(Cm)(Cp-Cm)]^-1, B=Cp A Cm^-1. Sigma_far=[(1-f)I+f B]^-1(-I); Sigma_patch=B Sigma_far. f=4*pi*R^3/(3*V), prescribed nominal sphere volume. No measured inclusion preload enters the prediction. Conditional Cm is the zero-load homogenized tensor of the same unforced random background; f remains nominal guaranteed sphere volume and the stepped halo is a recorded approximation.",
+  "quadrature": [
+    128,
+    256
+  ],
+  "quadrature_convergence_relative": 0.0001,
+  "transfer": "s=-tr(Sigma_patch)/3; T=Sigma_patch/s. p_D(R;T) from actual centre and patch rule on crystal, before inclusion eigensolve; retain nodes-rule sensitivity.",
+  "acceptance": {
+    "s_relative_error_le": 0.05,
+    "predicted_onset_relative_error_le": 0.05,
+    "patch_K_fraction_ge": 0.9
+  }
+}

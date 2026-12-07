@@ -1,0 +1,275 @@
+{
+  "pressure": 6.32870877798838e-08,
+  "sectors": {
+    "O": 2.6836015235208785e-07,
+    "B": 6.32870877798838e-08
+  },
+  "winner": "B",
+  "ties": [
+    "B"
+  ],
+  "bloch_k": [
+    0.5,
+    0.5,
+    0.0
+  ],
+  "acoustic": {
+    "censored": true,
+    "lower_bound": 6.347758191410125e-08,
+    "at_bound": {
+      "pressure": 6.347758191410125e-08,
+      "value": 0.46269838802327107,
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dense_min": 0.4626983880232712,
+      "directions": 20028
+    },
+    "dense80_at_bound": {
+      "pressure": 6.347758191410125e-08,
+      "value": 0.46269838802327107,
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dense_min": 0.4626983880232712,
+      "directions": 80028
+    }
+  },
+  "small_k": [
+    {
+      "norm": 0.025,
+      "k": [
+        0.0,
+        0.025,
+        0.0
+      ],
+      "pressure": 1.1822853427342768e-07
+    },
+    {
+      "norm": 0.0025,
+      "k": [
+        0.0,
+        0.0025,
+        0.0
+      ],
+      "pressure": 1.1796920706550126e-07
+    },
+    {
+      "norm": 0.001,
+      "k": [
+        0.0,
+        0.001,
+        0.0
+      ],
+      "pressure": 1.179669899690899e-07
+    }
+  ],
+  "direct_check": {
+    "k": [
+      0.5,
+      0.5,
+      0.0
+    ],
+    "pressure": 6.328708777988288e-08,
+    "root_relative_error": 1.4654943925052066e-14,
+    "residual": 1.507482098119336e-12
+  },
+  "audits": [
+    {
+      "order": 8,
+      "grid_min": 6.32870877798838e-08,
+      "grid_relative_improvement": 0.0,
+      "refined_min": 6.32870877798838e-08
+    }
+  ],
+  "optimizer_runs": [
+    {
+      "stage": "grid4_6",
+      "success": true,
+      "value": 6.32870877798838e-08,
+      "k": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "evaluations": 99
+    },
+    {
+      "stage": "grid4_6",
+      "success": true,
+      "value": 6.328708778001181e-08,
+      "k": [
+        -0.49999989172461035,
+        -0.4999998783751278,
+        -1.4327947833744338e-07
+      ],
+      "evaluations": 157
+    },
+    {
+      "stage": "grid4_6",
+      "success": true,
+      "value": 6.328708778004686e-08,
+      "k": [
+        -0.4999998504828773,
+        0.499999927437611,
+        6.494485406077806e-07
+      ],
+      "evaluations": 153
+    },
+    {
+      "stage": "grid4_6",
+      "success": true,
+      "value": 6.328708778001921e-08,
+      "k": [
+        -0.49999998501553133,
+        -0.49999992756414724,
+        9.69328809885539e-07
+      ],
+      "evaluations": 153
+    },
+    {
+      "stage": "grid4_6",
+      "success": true,
+      "value": 1.1796920697646165e-07,
+      "k": [
+        -2.172503294698099e-18,
+        0.0025,
+        -5.271550057466291e-15
+      ],
+      "evaluations": 18
+    },
+    {
+      "stage": "grid4_6",
+      "success": true,
+      "value": 1.1796920950866264e-07,
+      "k": [
+        -1.0036431033736677e-08,
+        0.0025002611269723104,
+        1.1141084927578257e-07
+      ],
+      "evaluations": 230
+    }
+  ],
+  "search_converged": true,
+  "acoustic_evaluations": [
+    {
+      "pressure": 6.328696120570824e-08,
+      "value": 0.4643145644763072,
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dense_min": 0.4643145644763073,
+      "directions": 20041
+    },
+    {
+      "pressure": 6.328696120570824e-08,
+      "value": 0.4643145644763072,
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dense_min": 0.4643145644763073,
+      "directions": 80041
+    },
+    {
+      "pressure": 6.347758191410125e-08,
+      "value": 0.46269838802327107,
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dense_min": 0.4626983880232712,
+      "directions": 20028
+    },
+    {
+      "pressure": 6.347758191410125e-08,
+      "value": 0.46269838802327107,
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dense_min": 0.4626983880232712,
+      "directions": 80028
+    }
+  ],
+  "cached_bloch_evaluations": 1298,
+  "fast_matrix_checks": [
+    1.554312234475219e-14,
+    8.215650382226158e-15,
+    2.0650148258027912e-14
+  ],
+  "dof": 210,
+  "net": "fqr",
+  "tag": "E_fqr_L8_d2",
+  "condition": "E",
+  "phase": "soft",
+  "path": "hydro",
+  "alpha": 0.02,
+  "T": [
+    [
+      -1.0,
+      -0.0,
+      -0.0
+    ],
+    [
+      -0.0,
+      -1.0,
+      -0.0
+    ],
+    [
+      -0.0,
+      -0.0,
+      -1.0
+    ]
+  ],
+  "s": 0.7885775109675731,
+  "applied": 8.025474591867509e-08,
+  "source": "t2_prediction_E_fqr_L8_d2.json",
+  "acoustic_completion": {
+    "old": {
+      "pressure": 6.32870877798838e-08,
+      "winner": "B",
+      "ties": [
+        "B"
+      ],
+      "acoustic": {
+        "censored": true,
+        "lower_bound": 6.328696120570824e-08,
+        "at_bound": {
+          "pressure": 6.328696120570824e-08,
+          "value": 0.4643145644763072,
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "dense_min": 0.4643145644763073,
+          "directions": 20041
+        },
+        "dense80_at_bound": {
+          "pressure": 6.328696120570824e-08,
+          "value": 0.4643145644763072,
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "dense_min": 0.4643145644763073,
+          "directions": 80041
+        }
+      }
+    },
+    "relative_threshold_change": 0.0,
+    "old_lower_bound": 6.328696120570824e-08,
+    "new_upper_bound": 6.347758191410125e-08
+  }
+}

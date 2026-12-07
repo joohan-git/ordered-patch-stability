@@ -1,0 +1,47 @@
+{
+  "net": "flq",
+  "condition": "E",
+  "tag": "E_flq_L8_d4",
+  "L": 8,
+  "div": 4,
+  "Rf": 0.34,
+  "rin": 0.02,
+  "rout": 0.03,
+  "shape": "spheroid",
+  "graph": "web",
+  "f1_exposed": false,
+  "exposure_label": "unexposed",
+  "parent_tag": "E_flq_L8_d2",
+  "mesh_boundary": true,
+  "nonlinear": true,
+  "classification": {
+    "full_fraction": 0.0,
+    "first_kind": "Bloch",
+    "k": "[0.0, 0.0, -0.5]",
+    "acoustic_tie": false,
+    "source": "t2_nl_reference_flq.json",
+    "graph": "t2_graph_flq.json"
+  },
+  "protocol": {
+    "pressure_ratios": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.95,
+      0.98,
+      1.0,
+      1.02,
+      1.05,
+      1.1,
+      1.15,
+      1.2,
+      1.25,
+      1.29
+    ]
+  },
+  "forecast_source": "t2_prediction_E_flq_L8_d2.json",
+  "actual_sector_selection": true,
+  "graph_sha256": "b056e2e47343b5a3475f441fd86e74b518652f271f5f24f85d3e5bf57d3b7fff"
+}

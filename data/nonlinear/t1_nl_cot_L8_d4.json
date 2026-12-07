@@ -1,0 +1,79 @@
+{
+  "net": "cot",
+  "L": 8,
+  "Rf": 0.34,
+  "div": 4,
+  "rows": [],
+  "failures": [
+    {
+      "stage": "pressure",
+      "error": "RuntimeError('Newton line search failed')",
+      "ratio": 0.0
+    },
+    {
+      "stage": "run",
+      "error": "RuntimeError('Newton line search failed')"
+    }
+  ],
+  "complete": false,
+  "ndof": 325635,
+  "R": 5.628519662260682,
+  "PD": 8.781282656674788e-07,
+  "p_linear": 2.4526908659987764e-06,
+  "linear_free_pressures": [
+    2.4526908659987383e-06,
+    2.487672865990888e-06,
+    2.49192353090059e-06
+  ],
+  "linear_residuals": [
+    2.8009033371548676e-12,
+    3.549374176016568e-09,
+    1.45249049493086e-09
+  ],
+  "linear_bloch": [],
+  "stored_linear": 2.4526908659987764e-06,
+  "linear_relative_mesh_shift": 0.0,
+  "linear_mode": {
+    "patch_energy_fraction": 0.9883353406199054,
+    "patch_cell_energy_fraction": 0.918437377938844,
+    "core_energy_fraction": 0.7781240438168733,
+    "boundary_energy_fraction": 0.22116123714464042,
+    "matrix_far_energy_fraction": 0.0007147190384863398,
+    "participation_fraction": 0.1461794447246336,
+    "energy_ipr": 0.013361146662440884,
+    "macro_elastic_fraction": 1.0765807598673093e-24,
+    "location": "patch-interior",
+    "energy_weighted_radius": 3.8033464501966594,
+    "peak_element_radius": 3.3351557766811193,
+    "cell_mode": [
+      3.0507879716245533e-16,
+      -2.8751005689614113e-16,
+      -8.390365885518945e-17,
+      1.3633553580296576e-12,
+      -3.973401707081774e-12,
+      2.7292620152953454e-12
+    ]
+  },
+  "ks": [
+    [
+      -0.007722476939530931,
+      0.007891565298256742,
+      0.038310161166077994
+    ],
+    [
+      -0.03454036261226279,
+      -0.01397733001367718,
+      0.038556474488602
+    ]
+  ],
+  "amplitude_cell_vector": [
+    -0.5773502691896258,
+    -0.5773502691896258,
+    -0.5773502691896258,
+    -0.0,
+    -0.0,
+    -0.0
+  ],
+  "amplitude_kind": "hydrostatic cell strain",
+  "linear_checkpoint": "t1_nl_cot_L8_d4_linear.npz"
+}

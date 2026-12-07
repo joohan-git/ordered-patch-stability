@@ -1,69 +1,61 @@
-# Ordered patches cap the stability of disordered frameworks
+# Finite domains filter instability modes in pressurized lattices
 
-Code and data for J. Nam, *Ordered patches cap the stability of disordered frameworks*.
+Computation code and numerical data for Joohan Nam's Letter, arXiv:2610.38501, version 2. This release also retains the computations and data for *Ordered patches cap the stability of disordered frameworks* in `v1/`.
 
-Archive: <https://doi.org/10.5281/zenodo.23682287>
+## Install
 
-## Requirements
-
-Python 3.12 with the packages in `requirements.txt`:
+Use Python 3.12 and install the numerical dependencies:
 
 ```text
 python -m pip install -r requirements.txt
 ```
 
-Two external datasets are not redistributed:
+## Reproduce the results
 
-- RCSR 3D nets (`rcsr3d_web.cgd`, <https://rcsr.net>). Set `RCSR_CGD` to the file.
-- Meekel et al., *Science* 379, 357 (2023) ([doi:10.1126/science.ade5239](https://doi.org/10.1126/science.ade5239)), Data S5 and S6. Set `MEEKEL_ROOT` to a directory containing `data_Meekel2023_Science/raw/science.ade5239_data_s5/` and `.../science.ade5239_data_s6/`. The extracted cluster connectivities are included, so `MEEKEL_ROOT` is needed only to rebuild them from the CIF files (`common/examples.py trumof-inputs`).
+Run these commands from the repository root. They recalculate statistics from the saved numerical records; they do not repeat the large eigenvalue searches or continuations. Failed forecasts count as misses, and finite-error statistics use the converged forecasts.
 
-## Quick test
+| Result family | Command | Results |
+|---|---|---|
+| Random composites | `python -B reproduce.py random` | Original 70-case scores and condition subsets, including 56/70 and 26/30 |
+| Ablations | `python -B reproduce.py l1a` | Original transfer, isolated inclusion, scalar clamp and tensor clamp comparisons |
+| Short-wave reductions | `python -B reproduce.py l1b` | Size fits and short-wave, curvature and global-correction scores |
+| Refined crystal searches | `python -B reproduce.py l1c` | Revised scores, error distribution, shielding, clamping, pressure shifts, mode census and mesh checks |
+| Spectral-width bridge | `python -B reproduce.py l1d` | 64-case correlation, class separation and failed joint pass criterion |
+| Wave packets | `python -B reproduce.py wavepacket` | Admissible-field bounds, branch values, regime estimates and operator checks |
+| Nonlinear scope | `python -B reproduce.py nonlinear` | All 14 classifications: 11 resolved, including 3/5 invariant and 8/9 symmetry-breaking cases |
+
+Add `--output results.json` to save a result. Add `--smoke --work work/check` to execute a small numerical kernel check as well. Use a separate work directory for each family.
+
+## Recompute numerical solutions
+
+`compute.py` runs a selected net in a new private directory using the production numerical kernels. It copies inputs there and replaces only the selected outputs. For example:
 
 ```text
-python -B smoke_test.py --cache work/smoke
+python -B compute.py forecast --net pcs --work work/forecast
+python -B compute.py reference --net pcs --work work/reference
+python -B compute.py l1a --net pcs --work work/ablation
+python -B compute.py l1b --net pcs --work work/shortwave
+python -B compute.py l1c --net pcs --work work/crystals
+python -B compute.py l1d --net pcs --work work/width
+python -B compute.py wavepacket --net ncj --radius 6 --work work/packet
+python -B compute.py nonlinear --net vnf --work work/continuation
 ```
 
-This recomputes the checkerboard threshold, the atlas rows of apo and cco and the TRUMOF-1 *Pc* onset (0.746 GPa), and exits with a nonzero code if a check fails.
+The reference and continuation calculations can be large. Calculations run sequentially with one numerical thread. The crystal command includes the acoustic-direction completion. Nonlinear runs generate their own displacement checkpoints; the release contains numerical continuation records, not the large checkpoint arrays. The 14-case sample includes unresolved cases, not 14 completed continuations. The supplied geometry records suffice for these Paper B commands. See `v1/README.md` for the earlier computations and their optional external datasets.
 
-## Running calculations
+## Layout
 
-Scripts are run through `run.py`, which works in a separate cache directory and writes results to `<cache>/outputs`:
+- `paper_b/`: analysis modules and portable solver sources.
+- `data/random/`, `data/analysis/`, `data/nonlinear/`: forecasts, references, ablations and continuations.
+- `data/inputs/`: graph records and numerical input definitions.
+- `data/prl_v33/`: numerical records from the v33 results bundle, retaining its v31/v32 lineage.
+- `v1/`: earlier scientific release and documentation.
+- `SHA256SUMS.json`: file integrity manifest.
 
-```text
-python -B run.py --cache work/atlas atlas/bootstrap.py --nets apo cco
-python -B run.py --cache work/atlas atlas/run_atlas.py --nets apo cco --workers 1
-python -B run.py --cache work/beam common/examples.py beam
-python -B run.py --cache work/truchet common/examples.py truchet --L 8 --R 4
-python -B run.py --cache work/inclusion common/examples.py inclusion --name cco --L 4
-python -B run.py --cache work/cowley common/examples.py cowley
-python -B run.py --cache work/trumof trumof/mechanics/verify.py --name trumof_1x1x1_7 --kind soft
-python -B run.py --cache work/stats truchet_2d/size_statistics.py
-```
+Numerical data and algorithms are retained. Local execution metadata and source-location records are omitted; solver paths and continuation adapters are portable. Cost comparisons are supplied as dimensionless ratios and degrees of freedom; raw execution timings are omitted. No plotting or manuscript-building tools are included.
 
-The `atlas/` scripts and the `atlas-check`, `mesh`, `beam`, `inclusion` and `modes` examples read the RCSR file. The other commands need no external data.
+## Citation and license
 
-`common/examples.py` provides further small examples: `atlas-check`, `mesh`, `beam`, `truchet`, `rule`, `compact3d`, `h2`, `ising`, `windows`, `cowley`, `inclusion`, `modes`, `trumof-inputs` and `trumof-correlated`. Full runs (the 876-net atlas, the sample cohorts and all TRUMOF-1 cases) take hours; they use the same scripts without the size limits shown above.
+Joohan Nam, *Finite domains filter instability modes in pressurized lattices: code and data*, version 2.0.0. Concept DOI: <https://doi.org/10.5281/zenodo.23682286>. Cite the article and the deposited version when available. Machine-readable citation: `CITATION.cff`.
 
-## Contents
-
-| Folder (`computations/`) | Paper section |
-|---|---|
-| `common/` | Beam elements, frame assembly, Bloch and acoustic operators |
-| `atlas/` | Crystal-net atlas (Fig. 5, Supplementary Tables 10–12) |
-| `truchet_2d/` | Two-dimensional Truchet frames (Figs. 2–4) |
-| `frame_3d/` | Three-dimensional frame (Fig. 2) |
-| `inclusions/` | Soft inclusions (Fig. 6, Supplementary Table 1) |
-| `prestress/` | Prestress transfer (Supplementary Tables 18–19) |
-| `selection_rule/` | Selection rule (Fig. 6, Supplementary Tables 16–17) |
-| `validation/` | Element and operator checks (Supplementary Tables 13–15) |
-| `trumof/` | TRUMOF-1 (Supplementary Section S7) |
-
-JSON files hold the computed results; NPZ files hold starting configurations and continuation states. `SHA256SUMS.json` lists file checksums.
-
-## Citation
-
-See `CITATION.cff`.
-
-## License
-
-MIT (`LICENSE`).
+MIT license, unchanged from version 1.0.0. See `LICENSE`.

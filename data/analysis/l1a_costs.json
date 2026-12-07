@@ -1,0 +1,65 @@
+{
+  "rows": [
+    {
+      "net": "ceo",
+      "condition": "A",
+      "shape": "sphere",
+      "crystal_dof": 252,
+      "patch_dof": 15324,
+      "composite_dof": 129024,
+      "patch_over_composite_dof": 0.11876860119047619,
+      "reference_source": "t1_reference_A_ceo_L8_d2.json",
+      "reference_complete": true,
+      "reference_over_forecast_cost_ratio": 252.45581395348836
+    },
+    {
+      "net": "gpu",
+      "condition": "C",
+      "shape": "cube",
+      "crystal_dof": 288,
+      "patch_dof": 4644,
+      "composite_dof": 147456,
+      "patch_over_composite_dof": 0.031494140625,
+      "reference_source": "t1_reference_C_gpu_L8_d2.json",
+      "reference_complete": true,
+      "reference_over_forecast_cost_ratio": 82.73443223443223
+    },
+    {
+      "net": "att",
+      "condition": "D",
+      "shape": "sphere",
+      "crystal_dof": 216,
+      "patch_dof": 11940,
+      "composite_dof": 110592,
+      "patch_over_composite_dof": 0.10796440972222222,
+      "reference_source": "t2_reference_D_att_L8_d2.json",
+      "reference_complete": true,
+      "reference_over_forecast_cost_ratio": 591.568493150685
+    },
+    {
+      "net": "jsm",
+      "condition": "E",
+      "shape": "spheroid",
+      "crystal_dof": 96,
+      "patch_dof": 1530,
+      "composite_dof": 49152,
+      "patch_over_composite_dof": 0.0311279296875,
+      "reference_source": "t2_reference_E_jsm_L8_d2.json",
+      "reference_complete": true,
+      "reference_over_forecast_cost_ratio": 279.93333333333334
+    },
+    {
+      "net": "cyg",
+      "condition": "F",
+      "shape": "two_spheres",
+      "crystal_dof": 126,
+      "patch_dof": 4608,
+      "composite_dof": 126000,
+      "patch_over_composite_dof": 0.036571428571428574,
+      "reference_source": "t2_reference_F_cyg_L10_d2.json",
+      "reference_complete": true,
+      "reference_over_forecast_cost_ratio": 147.09817351598173
+    }
+  ],
+  "scope": "Complete forecast and composite reference; dimensionless cost ratio retained."
+}

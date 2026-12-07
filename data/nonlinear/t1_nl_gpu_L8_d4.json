@@ -1,0 +1,79 @@
+{
+  "net": "gpu",
+  "L": 8,
+  "Rf": 0.34,
+  "div": 4,
+  "rows": [],
+  "failures": [
+    {
+      "stage": "pressure",
+      "error": "RuntimeError('Newton line search failed')",
+      "ratio": 0.0
+    },
+    {
+      "stage": "run",
+      "error": "RuntimeError('Newton line search failed')"
+    }
+  ],
+  "complete": false,
+  "ndof": 393219,
+  "R": 2.72003030107947,
+  "PD": 1.705888281562085e-06,
+  "p_linear": 5.410960034698757e-06,
+  "linear_free_pressures": [
+    5.410960034698838e-06,
+    5.4111317784118906e-06,
+    5.44651116016058e-06
+  ],
+  "linear_residuals": [
+    4.8526777405029536e-11,
+    5.584496920253858e-11,
+    3.8631876730934594e-12
+  ],
+  "linear_bloch": [],
+  "stored_linear": 5.410960034698757e-06,
+  "linear_relative_mesh_shift": 0.0,
+  "linear_mode": {
+    "patch_energy_fraction": 0.9935313822729913,
+    "patch_cell_energy_fraction": 0.9533529745805989,
+    "core_energy_fraction": 0.8009354424643046,
+    "boundary_energy_fraction": 0.19872480516120244,
+    "matrix_far_energy_fraction": 0.0003397523744930624,
+    "participation_fraction": 0.009552426961299343,
+    "energy_ipr": 0.20446374601060874,
+    "macro_elastic_fraction": 3.164320497741022e-06,
+    "location": "patch-interior",
+    "energy_weighted_radius": 1.2645499739423505,
+    "peak_element_radius": 0.581585064063382,
+    "cell_mode": [
+      7.479867322445049e-07,
+      3.5824737653207045e-07,
+      3.260592658125221e-06,
+      1.634507511509659e-05,
+      -0.0063939304576605075,
+      0.00011875282802418865
+    ]
+  },
+  "ks": [
+    [
+      0.0,
+      0.0,
+      -0.5
+    ],
+    [
+      0.0,
+      -0.5,
+      0.0
+    ]
+  ],
+  "amplitude_cell_vector": [
+    -0.00011696330082563037,
+    -5.601943706351252e-05,
+    -0.0005098615570329106,
+    -0.00255589284581005,
+    0.9998241671124248,
+    -0.018569477437665564
+  ],
+  "amplitude_kind": "volume reduction 1-J",
+  "linear_checkpoint": "t1_nl_gpu_L8_d4_linear.npz"
+}

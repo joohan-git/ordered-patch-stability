@@ -1,0 +1,47 @@
+{
+  "net": "svh",
+  "condition": "D",
+  "tag": "D_svh_L8_d4",
+  "L": 8,
+  "div": 4,
+  "Rf": 0.34,
+  "rin": 0.015,
+  "rout": 0.03,
+  "shape": "sphere",
+  "graph": "web",
+  "f1_exposed": true,
+  "exposure_label": "f1-exposed",
+  "parent_tag": "D_svh_L8_d2",
+  "mesh_boundary": false,
+  "nonlinear": true,
+  "classification": {
+    "full_fraction": 0.0,
+    "first_kind": "Bloch",
+    "k": "[0.0, 0.0, -0.5]",
+    "acoustic_tie": false,
+    "source": "t2_nl_reference_svh.json",
+    "graph": "t2_graph_svh.json"
+  },
+  "protocol": {
+    "pressure_ratios": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.95,
+      0.98,
+      1.0,
+      1.02,
+      1.05,
+      1.1,
+      1.15,
+      1.2,
+      1.25,
+      1.29
+    ]
+  },
+  "forecast_source": "t2_prediction_D_svh_L8_d2.json",
+  "actual_sector_selection": true,
+  "graph_sha256": "de34a38829d93f4f79b9135773149272bd0024a74cf1905fe2954707c39a6440"
+}

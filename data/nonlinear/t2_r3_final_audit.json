@@ -1,0 +1,130 @@
+{
+  "sealed_hashes_verified": true,
+  "original_25_completed_references_unchanged": true,
+  "selection_recomputed_and_verified": true,
+  "invariant": [
+    "E_wki_L8_d2",
+    "E_uom_L8_d2",
+    "F_dmc_L10_d2"
+  ],
+  "random_breaking": [
+    "D_svh_L8_d2",
+    "E_flq_L8_d2",
+    "D_att_L8_d2",
+    "F_sus_L10_d2"
+  ],
+  "matched_boundary": [
+    "D_skd_L8_d2",
+    "E_flq_L8_d2"
+  ],
+  "primary_count": 30,
+  "pooled_count": 70,
+  "t2_nonlinear_selected": 7,
+  "all_required_stages_attempted": true,
+  "unresolved_selected_nonlinear": [
+    {
+      "net": "wki",
+      "condition": "E",
+      "experiment": "t2",
+      "f1_exposed": false,
+      "actual_sector": "invariant",
+      "forecast_sector": "invariant",
+      "classification": "unresolved: matched path/diagnostic missing",
+      "success": false,
+      "shift": null,
+      "prospective_forecast_success": false,
+      "source": null
+    },
+    {
+      "net": "uom",
+      "condition": "E",
+      "experiment": "t2",
+      "f1_exposed": false,
+      "actual_sector": "invariant",
+      "forecast_sector": "symmetry-breaking",
+      "classification": "unresolved",
+      "success": false,
+      "shift": 0.028362100402355095,
+      "prospective_forecast_success": false,
+      "source": "t2_nl_uom_L8_d4.json"
+    }
+  ],
+  "interrupted_attempts": [
+    {
+      "stage": "pool",
+      "script": "t2_pool.py",
+      "args": [],
+      "log": "t2_run_pool.log",
+      "create_time": 1796397627.267326,
+      "returncode": "unobserved; completed pool output verified",
+      "coordinator_interrupted": true
+    },
+    {
+      "stage": "reference_F_tpr_L10_d2",
+      "script": "t2_reference.py",
+      "args": [
+        "F_tpr_L10_d2"
+      ],
+      "log": "t2_run_reference_F_tpr_L10_d2.log",
+      "create_time": 1796422314.7732928,
+      "interrupted": true,
+      "returncode": "interrupted; last resource sample is a lower bound"
+    },
+    {
+      "stage": "reference_F_tpr_L10_d2",
+      "script": "t2_reference.py",
+      "args": [
+        "F_tpr_L10_d2"
+      ],
+      "log": "t2_run_reference_F_tpr_L10_d2.log",
+      "create_time": 1796423032.8224256,
+      "interrupted": true,
+      "returncode": "interrupted; last resource sample is a lower bound"
+    }
+  ],
+  "numerical_execution_failures": [
+    {
+      "stage": "nonlinear_wki",
+      "script": "t2_nonlinear_worker.py",
+      "args": [
+        "wki"
+      ],
+      "log": "t2_run_nonlinear_wki.log",
+      "create_time": 1796442717.034306,
+      "returncode": 91
+    },
+    {
+      "stage": "nonlinear_dmc",
+      "script": "t2_nonlinear_worker.py",
+      "args": [
+        "dmc"
+      ],
+      "log": "t2_run_nonlinear_dmc.log",
+      "create_time": 1796443341.7889974,
+      "returncode": 91
+    },
+    {
+      "stage": "nonlinear_restart_dmc",
+      "script": "t2_nonlinear_worker.py",
+      "args": [
+        "dmc",
+        "t2_nl_dmc_L10_d4.json"
+      ],
+      "log": "t2_run_nonlinear_restart_dmc.log",
+      "create_time": 1796448668.0837028,
+      "returncode": 91
+    },
+    {
+      "stage": "nonlinear_memory_repair_wki",
+      "script": "t2_memory_checkpoint_worker.py",
+      "args": [
+        "path",
+        "wki"
+      ],
+      "log": "t2_run_nonlinear_memory_repair_wki.log",
+      "create_time": 1796456274.725662,
+      "returncode": 1
+    }
+  ],
+  "cost_note": "Interrupted samples are lower bounds; light preparation/finalization not fully metered. Summed attempt wall time is not calendar duration."
+}

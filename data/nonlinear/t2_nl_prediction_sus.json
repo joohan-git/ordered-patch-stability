@@ -1,0 +1,47 @@
+{
+  "net": "sus",
+  "condition": "F",
+  "tag": "F_sus_L10_d4",
+  "L": 10,
+  "div": 4,
+  "Rf": 0.34,
+  "rin": 0.02,
+  "rout": 0.03,
+  "shape": "two_spheres",
+  "graph": "web",
+  "f1_exposed": false,
+  "exposure_label": "unexposed",
+  "parent_tag": "F_sus_L10_d2",
+  "mesh_boundary": false,
+  "nonlinear": true,
+  "classification": {
+    "full_fraction": 0.0,
+    "first_kind": "Bloch",
+    "k": "[-0.5, -0.5, 0.0]",
+    "acoustic_tie": false,
+    "source": "t2_nl_reference_sus.json",
+    "graph": "t2_graph_sus.json"
+  },
+  "protocol": {
+    "pressure_ratios": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.95,
+      0.98,
+      1.0,
+      1.02,
+      1.05,
+      1.1,
+      1.15,
+      1.2,
+      1.25,
+      1.29
+    ]
+  },
+  "forecast_source": "t2_prediction_F_sus_L10_d2.json",
+  "actual_sector_selection": true,
+  "graph_sha256": "648992a60ff69a8a0a78cca8c9e024a9b1610eeadee32f707b33573ecc05f87f"
+}

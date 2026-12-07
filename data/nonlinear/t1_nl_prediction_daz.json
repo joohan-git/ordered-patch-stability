@@ -1,0 +1,45 @@
+{
+  "net": "daz",
+  "condition": "A",
+  "tag": "A_daz_L8_d4",
+  "L": 8,
+  "div": 4,
+  "Rf": 0.34,
+  "rin": 0.02,
+  "rout": 0.03,
+  "shape": "sphere",
+  "graph": "web",
+  "parent_tag": "A_daz_L8_d2",
+  "mesh_boundary": false,
+  "nonlinear": true,
+  "classification": {
+    "full_fraction": 0.0,
+    "first_kind": "Bloch",
+    "k": "[-0.5, 0.0, -0.5]",
+    "acoustic_tie": false,
+    "source": "t1_nl_reference_daz.json",
+    "graph": "t1_graph_daz.json"
+  },
+  "protocol": {
+    "pressure_ratios": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.95,
+      0.98,
+      1.0,
+      1.02,
+      1.05,
+      1.1,
+      1.15,
+      1.2,
+      1.25,
+      1.29
+    ]
+  },
+  "forecast_source": "t1_prediction_A_daz_L8_d2.json",
+  "actual_sector_selection": true,
+  "graph_sha256": "5abbcc55be753df94e764e3502b23a216c708f5008cad3bab1a30e0223d0cf06"
+}

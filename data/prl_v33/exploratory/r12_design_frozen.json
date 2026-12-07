@@ -1,0 +1,19 @@
+{
+  "stage": "Final design completion, before matrix-acoustic predictions and before any blind prediction",
+  "training_exposure": "All 30 r9 and all 16 r11 composites are available for disclosed design assessment. None is a blind validation case for r12.",
+  "primary_candidate": "Ritz restriction of the first phase-cell model to each phase zero-load internal correctors",
+  "transfer": "Unchanged r9 periodic constant-polarization mean-stress transfer. Sigma_i=s_pred T_pred; Sigma_m=(-I-f Sigma_i)/(1-f). No empirical anisotropy correction.",
+  "coordinates": "Only e (6) and F (9). Internal phase coordinates equal their zero-load minimizers for F_i or F_m. This is the first derivative at zero load of each full relaxed phase tangent.",
+  "energy": "Same as first candidate, but K_i,H_i projected with B_i=[-K_uu^-1 K_uF; I_9] before coupling phases.",
+  "branches": "p_G is the frozen-corrector phase-cell symmetric free-cell root; p_A is its full9-gradient acoustic root if earlier (retain the small rotation defect of this approximation rather than assuming exact Ward identity). p_M is min of thick-phase Gamma, fixed19Bloch and dense acoustic limit on predicted mean matrix stress. p_ext=min(p_G,p_A,p_M); final=min(p_patch,p_ext).",
+  "rationale": "The first candidate introduces unconstrained spatially constant optical phase modes, which omit finite-domain confinement (observed oof0.407, bcn0.738, fsh0.751 actual). These degrees of freedom belong to the separate finite-ball branch. The Ritz restriction removes them from the extended branch without a fitted cutoff or empirical coefficient.",
+  "limitations": "Freezing internal crystal correctors ignores their load-dependent relaxation and gives a trial-space estimate. A positive energy constraint at zero load is retained without its initial-stress derivative. May still overestimate extended roots and does not fix transfer.",
+  "design_decision": "Assess this one parameter-free candidate on all46. Any subsequent revision requires its own disclosed formula and results before blind freeze; no outcome replacements.",
+  "resources": {
+    "local_only": true,
+    "heavy_processes": 1
+  },
+  "transfer_correction": "None. Constant-polarization Galerkin transfer retained. A higher-order spatial polarization basis would be needed for an independently justified correction; no multiplicative fit to may/vna.",
+  "blind_target": "At least80% of all declared new cases within10%, counting numerical and prediction failures as misses. No replacements.",
+  "completion_note": "Explicit acoustic root search supplements the candidate: negative acoustic minima below p_G were found in the internal consistency checks, so PD cannot replace the acoustic calculation. No fitted corrections."
+}

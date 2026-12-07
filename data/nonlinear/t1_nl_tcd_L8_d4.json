@@ -1,0 +1,89 @@
+{
+  "net": "tcd",
+  "L": 8,
+  "Rf": 0.34,
+  "div": 4,
+  "rows": [],
+  "failures": [
+    {
+      "stage": "pressure",
+      "error": "RuntimeError('Newton line search failed')",
+      "ratio": 0.0
+    },
+    {
+      "stage": "run",
+      "error": "RuntimeError('Newton line search failed')"
+    }
+  ],
+  "complete": false,
+  "ndof": 294915,
+  "R": 2.3557544907438825,
+  "PD": 1.211845470885221e-06,
+  "p_linear": 6.9612319270027315e-06,
+  "linear_free_pressures": [
+    6.961231927457795e-06,
+    6.976502175460859e-06,
+    7.022643710042775e-06
+  ],
+  "linear_residuals": [
+    5.178505962268263e-11,
+    3.4513802389384303e-11,
+    1.3578361971818504e-10
+  ],
+  "linear_bloch": [
+    {
+      "k": [
+        0.0,
+        0.0,
+        -0.5
+      ],
+      "p": 6.9612319270027315e-06,
+      "residual": 3.9261847670425626e-10
+    }
+  ],
+  "stored_linear": 6.961231927002726e-06,
+  "linear_relative_mesh_shift": 6.661338147750939e-16,
+  "linear_mode": {
+    "patch_energy_fraction": 0.9983219467014992,
+    "patch_cell_energy_fraction": 0.999215960115763,
+    "core_energy_fraction": 0.7784406029947736,
+    "boundary_energy_fraction": 0.22154462449063123,
+    "matrix_far_energy_fraction": 1.4772514595325751e-05,
+    "participation_fraction": 0.004305655224889572,
+    "energy_ipr": 0.4536185314396817,
+    "macro_elastic_fraction": 5.090051591619685e-27,
+    "location": "patch-interior",
+    "energy_weighted_radius": 1.0378962757090957,
+    "peak_element_radius": 0.8347639343572635,
+    "cell_mode": [
+      -8.351811052844472e-15,
+      -7.71157387756522e-15,
+      -9.696612546858199e-15,
+      -5.3132408711789843e-17,
+      -6.4371505494693546e-15,
+      -4.1701895668065634e-16
+    ]
+  },
+  "ks": [
+    [
+      0.0,
+      0.0,
+      -0.5
+    ],
+    [
+      -0.15885534089999997,
+      0.04924655040000003,
+      0.24893624449999996
+    ]
+  ],
+  "amplitude_cell_vector": [
+    -0.5773502691896258,
+    -0.5773502691896258,
+    -0.5773502691896258,
+    -0.0,
+    -0.0,
+    -0.0
+  ],
+  "amplitude_kind": "hydrostatic cell strain",
+  "linear_checkpoint": "t1_nl_tcd_L8_d4_linear.npz"
+}

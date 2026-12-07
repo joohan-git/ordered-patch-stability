@@ -1,0 +1,45 @@
+{
+  "net": "gpu",
+  "condition": "C",
+  "tag": "C_gpu_L8_d4",
+  "L": 8,
+  "div": 4,
+  "Rf": 0.34,
+  "rin": 0.02,
+  "rout": 0.03,
+  "shape": "cube",
+  "graph": "web",
+  "parent_tag": "C_gpu_L8_d2",
+  "mesh_boundary": false,
+  "nonlinear": true,
+  "classification": {
+    "full_fraction": 1.0,
+    "first_kind": "free_cell",
+    "k": "null",
+    "acoustic_tie": false,
+    "source": "t1_nl_reference_gpu.json",
+    "graph": "t1_graph_gpu.json"
+  },
+  "protocol": {
+    "pressure_ratios": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.95,
+      0.98,
+      1.0,
+      1.02,
+      1.05,
+      1.1,
+      1.15,
+      1.2,
+      1.25,
+      1.29
+    ]
+  },
+  "forecast_source": "t1_prediction_C_gpu_L8_d2.json",
+  "actual_sector_selection": true,
+  "graph_sha256": "4567d9ab0f8d13785cae3c2980d383288bbad742c6776d71a08e6b3e4c9cd7ae"
+}

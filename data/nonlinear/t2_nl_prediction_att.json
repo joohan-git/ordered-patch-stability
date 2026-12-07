@@ -1,0 +1,47 @@
+{
+  "net": "att",
+  "condition": "D",
+  "tag": "D_att_L8_d4",
+  "L": 8,
+  "div": 4,
+  "Rf": 0.34,
+  "rin": 0.015,
+  "rout": 0.03,
+  "shape": "sphere",
+  "graph": "web",
+  "f1_exposed": false,
+  "exposure_label": "unexposed",
+  "parent_tag": "D_att_L8_d2",
+  "mesh_boundary": false,
+  "nonlinear": true,
+  "classification": {
+    "full_fraction": 0.0,
+    "first_kind": "Bloch",
+    "k": "[0.0, -0.5, 0.0]",
+    "acoustic_tie": false,
+    "source": "t2_nl_reference_att.json",
+    "graph": "t2_graph_att.json"
+  },
+  "protocol": {
+    "pressure_ratios": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.95,
+      0.98,
+      1.0,
+      1.02,
+      1.05,
+      1.1,
+      1.15,
+      1.2,
+      1.25,
+      1.29
+    ]
+  },
+  "forecast_source": "t2_prediction_D_att_L8_d2.json",
+  "actual_sector_selection": true,
+  "graph_sha256": "11e2e988781d6034a26ffd8f9adf2daeb587bc052e6fe7899e7675ff21610b07"
+}

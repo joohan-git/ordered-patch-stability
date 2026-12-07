@@ -1,0 +1,7023 @@
+{
+  "net": "uom",
+  "condition": "E",
+  "tag": "E_uom_L8_d2",
+  "L": 8,
+  "div": 2,
+  "Rf": 0.34,
+  "rin": 0.02,
+  "rout": 0.03,
+  "shape": "spheroid",
+  "graph": "web",
+  "f1_exposed": false,
+  "exposure_label": "unexposed",
+  "complete": true,
+  "ndof": 55296,
+  "preload_residual": 2.1031538923298515e-14,
+  "reference_only": true,
+  "checks": [
+    {
+      "kind": "Gamma",
+      "seed": 2026121301,
+      "pressure": [
+        2.9328560300753773e-07,
+        2.969663073686721e-07,
+        2.9767834901924554e-07,
+        2.989609495433864e-07
+      ],
+      "residual": [
+        1.4817458676534197e-12,
+        1.6016901850771546e-12,
+        1.3124614974664263e-12,
+        4.0417490948147343e-11
+      ]
+    },
+    {
+      "kind": "free_cell",
+      "seed": 2026121301,
+      "pressure": [
+        2.932855887358318e-07,
+        2.9696617388809073e-07,
+        2.976783465704519e-07,
+        2.989609214318046e-07
+      ],
+      "residual": [
+        2.6911190611573685e-12,
+        2.1582251513925935e-12,
+        4.784850967388765e-12,
+        3.2686951391419414e-12
+      ]
+    },
+    {
+      "kind": "Gamma",
+      "seed": 2026121302,
+      "pressure": [
+        2.9328560300753953e-07,
+        2.969663073686745e-07,
+        2.976783490192444e-07,
+        2.989609495433859e-07
+      ],
+      "residual": [
+        1.5242141954593134e-12,
+        1.44460441585382e-12,
+        1.3643610272584117e-12,
+        3.3515822384616453e-12
+      ]
+    },
+    {
+      "kind": "free_cell",
+      "seed": 2026121302,
+      "pressure": [
+        2.932855887358313e-07,
+        2.969661738880909e-07,
+        2.9767834657045005e-07,
+        2.9896092143180223e-07
+      ],
+      "residual": [
+        1.6701627843000672e-12,
+        1.5503200765944947e-12,
+        1.5349579558185512e-12,
+        1.3650899732180086e-12
+      ]
+    }
+  ],
+  "grid": [
+    {
+      "level": 2,
+      "key": "0.0000000000,0.0000000000,-0.5000000000",
+      "k": [
+        0.0,
+        0.0,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 2,
+      "key": "0.0000000000,-0.5000000000,0.0000000000",
+      "k": [
+        0.0,
+        -0.5,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 2,
+      "key": "0.0000000000,-0.5000000000,-0.5000000000",
+      "k": [
+        0.0,
+        -0.5,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 2,
+      "key": "-0.5000000000,0.0000000000,0.0000000000",
+      "k": [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 2,
+      "key": "-0.5000000000,0.0000000000,-0.5000000000",
+      "k": [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 2,
+      "key": "-0.5000000000,-0.5000000000,0.0000000000",
+      "k": [
+        -0.5,
+        -0.5,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 2,
+      "key": "-0.5000000000,-0.5000000000,-0.5000000000",
+      "k": [
+        -0.5,
+        -0.5,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "0.0000000000,0.0000000000,-0.2500000000",
+      "k": [
+        0.0,
+        0.0,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "0.0000000000,-0.2500000000,0.0000000000",
+      "k": [
+        0.0,
+        -0.25,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "0.0000000000,-0.2500000000,-0.2500000000",
+      "k": [
+        0.0,
+        -0.25,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "0.0000000000,-0.2500000000,-0.5000000000",
+      "k": [
+        0.0,
+        -0.25,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "0.0000000000,-0.2500000000,0.2500000000",
+      "k": [
+        0.0,
+        -0.25,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "0.0000000000,-0.5000000000,-0.2500000000",
+      "k": [
+        0.0,
+        -0.5,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,0.0000000000,0.0000000000",
+      "k": [
+        -0.25,
+        0.0,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,0.0000000000,-0.2500000000",
+      "k": [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,0.0000000000,-0.5000000000",
+      "k": [
+        -0.25,
+        0.0,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,0.0000000000,0.2500000000",
+      "k": [
+        -0.25,
+        0.0,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,-0.2500000000,0.0000000000",
+      "k": [
+        -0.25,
+        -0.25,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,-0.2500000000,-0.2500000000",
+      "k": [
+        -0.25,
+        -0.25,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,-0.2500000000,-0.5000000000",
+      "k": [
+        -0.25,
+        -0.25,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,-0.2500000000,0.2500000000",
+      "k": [
+        -0.25,
+        -0.25,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,-0.5000000000,0.0000000000",
+      "k": [
+        -0.25,
+        -0.5,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,-0.5000000000,-0.2500000000",
+      "k": [
+        -0.25,
+        -0.5,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,-0.5000000000,-0.5000000000",
+      "k": [
+        -0.25,
+        -0.5,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,-0.5000000000,0.2500000000",
+      "k": [
+        -0.25,
+        -0.5,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,0.2500000000,0.0000000000",
+      "k": [
+        -0.25,
+        0.25,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,0.2500000000,-0.2500000000",
+      "k": [
+        -0.25,
+        0.25,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,0.2500000000,-0.5000000000",
+      "k": [
+        -0.25,
+        0.25,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.2500000000,0.2500000000,0.2500000000",
+      "k": [
+        -0.25,
+        0.25,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.5000000000,0.0000000000,-0.2500000000",
+      "k": [
+        -0.5,
+        0.0,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.5000000000,-0.2500000000,0.0000000000",
+      "k": [
+        -0.5,
+        -0.25,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.5000000000,-0.2500000000,-0.2500000000",
+      "k": [
+        -0.5,
+        -0.25,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.5000000000,-0.2500000000,-0.5000000000",
+      "k": [
+        -0.5,
+        -0.25,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.5000000000,-0.2500000000,0.2500000000",
+      "k": [
+        -0.5,
+        -0.25,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 4,
+      "key": "-0.5000000000,-0.5000000000,-0.2500000000",
+      "k": [
+        -0.5,
+        -0.5,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,0.0000000000,-0.1250000000",
+      "k": [
+        0.0,
+        0.0,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,0.0000000000,-0.3750000000",
+      "k": [
+        0.0,
+        0.0,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.1250000000,0.0000000000",
+      "k": [
+        0.0,
+        -0.125,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.1250000000,-0.1250000000",
+      "k": [
+        0.0,
+        -0.125,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.1250000000,-0.2500000000",
+      "k": [
+        0.0,
+        -0.125,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.1250000000,-0.3750000000",
+      "k": [
+        0.0,
+        -0.125,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.1250000000,-0.5000000000",
+      "k": [
+        0.0,
+        -0.125,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.1250000000,0.3750000000",
+      "k": [
+        0.0,
+        -0.125,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.1250000000,0.2500000000",
+      "k": [
+        0.0,
+        -0.125,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.1250000000,0.1250000000",
+      "k": [
+        0.0,
+        -0.125,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.2500000000,-0.1250000000",
+      "k": [
+        0.0,
+        -0.25,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.2500000000,-0.3750000000",
+      "k": [
+        0.0,
+        -0.25,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.2500000000,0.3750000000",
+      "k": [
+        0.0,
+        -0.25,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.2500000000,0.1250000000",
+      "k": [
+        0.0,
+        -0.25,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.3750000000,0.0000000000",
+      "k": [
+        0.0,
+        -0.375,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.3750000000,-0.1250000000",
+      "k": [
+        0.0,
+        -0.375,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.3750000000,-0.2500000000",
+      "k": [
+        0.0,
+        -0.375,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.3750000000,-0.3750000000",
+      "k": [
+        0.0,
+        -0.375,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.3750000000,-0.5000000000",
+      "k": [
+        0.0,
+        -0.375,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.3750000000,0.3750000000",
+      "k": [
+        0.0,
+        -0.375,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.3750000000,0.2500000000",
+      "k": [
+        0.0,
+        -0.375,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.3750000000,0.1250000000",
+      "k": [
+        0.0,
+        -0.375,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.5000000000,-0.1250000000",
+      "k": [
+        0.0,
+        -0.5,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "0.0000000000,-0.5000000000,-0.3750000000",
+      "k": [
+        0.0,
+        -0.5,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.0000000000,0.0000000000",
+      "k": [
+        -0.125,
+        0.0,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.0000000000,-0.1250000000",
+      "k": [
+        -0.125,
+        0.0,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.0000000000,-0.2500000000",
+      "k": [
+        -0.125,
+        0.0,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.0000000000,-0.3750000000",
+      "k": [
+        -0.125,
+        0.0,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.0000000000,-0.5000000000",
+      "k": [
+        -0.125,
+        0.0,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.0000000000,0.3750000000",
+      "k": [
+        -0.125,
+        0.0,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.0000000000,0.2500000000",
+      "k": [
+        -0.125,
+        0.0,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.0000000000,0.1250000000",
+      "k": [
+        -0.125,
+        0.0,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.1250000000,0.0000000000",
+      "k": [
+        -0.125,
+        -0.125,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.1250000000,-0.1250000000",
+      "k": [
+        -0.125,
+        -0.125,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.1250000000,-0.2500000000",
+      "k": [
+        -0.125,
+        -0.125,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.1250000000,-0.3750000000",
+      "k": [
+        -0.125,
+        -0.125,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.1250000000,-0.5000000000",
+      "k": [
+        -0.125,
+        -0.125,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.1250000000,0.3750000000",
+      "k": [
+        -0.125,
+        -0.125,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.1250000000,0.2500000000",
+      "k": [
+        -0.125,
+        -0.125,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.1250000000,0.1250000000",
+      "k": [
+        -0.125,
+        -0.125,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.2500000000,0.0000000000",
+      "k": [
+        -0.125,
+        -0.25,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.2500000000,-0.1250000000",
+      "k": [
+        -0.125,
+        -0.25,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.2500000000,-0.2500000000",
+      "k": [
+        -0.125,
+        -0.25,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.2500000000,-0.3750000000",
+      "k": [
+        -0.125,
+        -0.25,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.2500000000,-0.5000000000",
+      "k": [
+        -0.125,
+        -0.25,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.2500000000,0.3750000000",
+      "k": [
+        -0.125,
+        -0.25,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.2500000000,0.2500000000",
+      "k": [
+        -0.125,
+        -0.25,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.2500000000,0.1250000000",
+      "k": [
+        -0.125,
+        -0.25,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.3750000000,0.0000000000",
+      "k": [
+        -0.125,
+        -0.375,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.3750000000,-0.1250000000",
+      "k": [
+        -0.125,
+        -0.375,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.3750000000,-0.2500000000",
+      "k": [
+        -0.125,
+        -0.375,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.3750000000,-0.3750000000",
+      "k": [
+        -0.125,
+        -0.375,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.3750000000,-0.5000000000",
+      "k": [
+        -0.125,
+        -0.375,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.3750000000,0.3750000000",
+      "k": [
+        -0.125,
+        -0.375,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.3750000000,0.2500000000",
+      "k": [
+        -0.125,
+        -0.375,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.3750000000,0.1250000000",
+      "k": [
+        -0.125,
+        -0.375,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.5000000000,0.0000000000",
+      "k": [
+        -0.125,
+        -0.5,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.5000000000,-0.1250000000",
+      "k": [
+        -0.125,
+        -0.5,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.5000000000,-0.2500000000",
+      "k": [
+        -0.125,
+        -0.5,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.5000000000,-0.3750000000",
+      "k": [
+        -0.125,
+        -0.5,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.5000000000,-0.5000000000",
+      "k": [
+        -0.125,
+        -0.5,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.5000000000,0.3750000000",
+      "k": [
+        -0.125,
+        -0.5,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.5000000000,0.2500000000",
+      "k": [
+        -0.125,
+        -0.5,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,-0.5000000000,0.1250000000",
+      "k": [
+        -0.125,
+        -0.5,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.3750000000,0.0000000000",
+      "k": [
+        -0.125,
+        0.375,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.3750000000,-0.1250000000",
+      "k": [
+        -0.125,
+        0.375,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.3750000000,-0.2500000000",
+      "k": [
+        -0.125,
+        0.375,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.3750000000,-0.3750000000",
+      "k": [
+        -0.125,
+        0.375,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.3750000000,-0.5000000000",
+      "k": [
+        -0.125,
+        0.375,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.3750000000,0.3750000000",
+      "k": [
+        -0.125,
+        0.375,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.3750000000,0.2500000000",
+      "k": [
+        -0.125,
+        0.375,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.3750000000,0.1250000000",
+      "k": [
+        -0.125,
+        0.375,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.2500000000,0.0000000000",
+      "k": [
+        -0.125,
+        0.25,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.2500000000,-0.1250000000",
+      "k": [
+        -0.125,
+        0.25,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.2500000000,-0.2500000000",
+      "k": [
+        -0.125,
+        0.25,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.2500000000,-0.3750000000",
+      "k": [
+        -0.125,
+        0.25,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.2500000000,-0.5000000000",
+      "k": [
+        -0.125,
+        0.25,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.2500000000,0.3750000000",
+      "k": [
+        -0.125,
+        0.25,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.2500000000,0.2500000000",
+      "k": [
+        -0.125,
+        0.25,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.2500000000,0.1250000000",
+      "k": [
+        -0.125,
+        0.25,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.1250000000,0.0000000000",
+      "k": [
+        -0.125,
+        0.125,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.1250000000,-0.1250000000",
+      "k": [
+        -0.125,
+        0.125,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.1250000000,-0.2500000000",
+      "k": [
+        -0.125,
+        0.125,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.1250000000,-0.3750000000",
+      "k": [
+        -0.125,
+        0.125,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.1250000000,-0.5000000000",
+      "k": [
+        -0.125,
+        0.125,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.1250000000,0.3750000000",
+      "k": [
+        -0.125,
+        0.125,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.1250000000,0.2500000000",
+      "k": [
+        -0.125,
+        0.125,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.1250000000,0.1250000000,0.1250000000",
+      "k": [
+        -0.125,
+        0.125,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.0000000000,-0.1250000000",
+      "k": [
+        -0.25,
+        0.0,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.0000000000,-0.3750000000",
+      "k": [
+        -0.25,
+        0.0,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.0000000000,0.3750000000",
+      "k": [
+        -0.25,
+        0.0,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.0000000000,0.1250000000",
+      "k": [
+        -0.25,
+        0.0,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.1250000000,0.0000000000",
+      "k": [
+        -0.25,
+        -0.125,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.1250000000,-0.1250000000",
+      "k": [
+        -0.25,
+        -0.125,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.1250000000,-0.2500000000",
+      "k": [
+        -0.25,
+        -0.125,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.1250000000,-0.3750000000",
+      "k": [
+        -0.25,
+        -0.125,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.1250000000,-0.5000000000",
+      "k": [
+        -0.25,
+        -0.125,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.1250000000,0.3750000000",
+      "k": [
+        -0.25,
+        -0.125,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.1250000000,0.2500000000",
+      "k": [
+        -0.25,
+        -0.125,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.1250000000,0.1250000000",
+      "k": [
+        -0.25,
+        -0.125,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.2500000000,-0.1250000000",
+      "k": [
+        -0.25,
+        -0.25,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.2500000000,-0.3750000000",
+      "k": [
+        -0.25,
+        -0.25,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.2500000000,0.3750000000",
+      "k": [
+        -0.25,
+        -0.25,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.2500000000,0.1250000000",
+      "k": [
+        -0.25,
+        -0.25,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.3750000000,0.0000000000",
+      "k": [
+        -0.25,
+        -0.375,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.3750000000,-0.1250000000",
+      "k": [
+        -0.25,
+        -0.375,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.3750000000,-0.2500000000",
+      "k": [
+        -0.25,
+        -0.375,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.3750000000,-0.3750000000",
+      "k": [
+        -0.25,
+        -0.375,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.3750000000,-0.5000000000",
+      "k": [
+        -0.25,
+        -0.375,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.3750000000,0.3750000000",
+      "k": [
+        -0.25,
+        -0.375,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.3750000000,0.2500000000",
+      "k": [
+        -0.25,
+        -0.375,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.3750000000,0.1250000000",
+      "k": [
+        -0.25,
+        -0.375,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.5000000000,-0.1250000000",
+      "k": [
+        -0.25,
+        -0.5,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.5000000000,-0.3750000000",
+      "k": [
+        -0.25,
+        -0.5,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.5000000000,0.3750000000",
+      "k": [
+        -0.25,
+        -0.5,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,-0.5000000000,0.1250000000",
+      "k": [
+        -0.25,
+        -0.5,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.3750000000,0.0000000000",
+      "k": [
+        -0.25,
+        0.375,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.3750000000,-0.1250000000",
+      "k": [
+        -0.25,
+        0.375,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.3750000000,-0.2500000000",
+      "k": [
+        -0.25,
+        0.375,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.3750000000,-0.3750000000",
+      "k": [
+        -0.25,
+        0.375,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.3750000000,-0.5000000000",
+      "k": [
+        -0.25,
+        0.375,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.3750000000,0.3750000000",
+      "k": [
+        -0.25,
+        0.375,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.3750000000,0.2500000000",
+      "k": [
+        -0.25,
+        0.375,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.3750000000,0.1250000000",
+      "k": [
+        -0.25,
+        0.375,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.2500000000,-0.1250000000",
+      "k": [
+        -0.25,
+        0.25,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.2500000000,-0.3750000000",
+      "k": [
+        -0.25,
+        0.25,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.2500000000,0.3750000000",
+      "k": [
+        -0.25,
+        0.25,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.2500000000,0.1250000000",
+      "k": [
+        -0.25,
+        0.25,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.1250000000,0.0000000000",
+      "k": [
+        -0.25,
+        0.125,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.1250000000,-0.1250000000",
+      "k": [
+        -0.25,
+        0.125,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.1250000000,-0.2500000000",
+      "k": [
+        -0.25,
+        0.125,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.1250000000,-0.3750000000",
+      "k": [
+        -0.25,
+        0.125,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.1250000000,-0.5000000000",
+      "k": [
+        -0.25,
+        0.125,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.1250000000,0.3750000000",
+      "k": [
+        -0.25,
+        0.125,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.1250000000,0.2500000000",
+      "k": [
+        -0.25,
+        0.125,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.2500000000,0.1250000000,0.1250000000",
+      "k": [
+        -0.25,
+        0.125,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.0000000000,0.0000000000",
+      "k": [
+        -0.375,
+        0.0,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.0000000000,-0.1250000000",
+      "k": [
+        -0.375,
+        0.0,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.0000000000,-0.2500000000",
+      "k": [
+        -0.375,
+        0.0,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.0000000000,-0.3750000000",
+      "k": [
+        -0.375,
+        0.0,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.0000000000,-0.5000000000",
+      "k": [
+        -0.375,
+        0.0,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.0000000000,0.3750000000",
+      "k": [
+        -0.375,
+        0.0,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.0000000000,0.2500000000",
+      "k": [
+        -0.375,
+        0.0,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.0000000000,0.1250000000",
+      "k": [
+        -0.375,
+        0.0,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.1250000000,0.0000000000",
+      "k": [
+        -0.375,
+        -0.125,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.1250000000,-0.1250000000",
+      "k": [
+        -0.375,
+        -0.125,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.1250000000,-0.2500000000",
+      "k": [
+        -0.375,
+        -0.125,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.1250000000,-0.3750000000",
+      "k": [
+        -0.375,
+        -0.125,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.1250000000,-0.5000000000",
+      "k": [
+        -0.375,
+        -0.125,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.1250000000,0.3750000000",
+      "k": [
+        -0.375,
+        -0.125,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.1250000000,0.2500000000",
+      "k": [
+        -0.375,
+        -0.125,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.1250000000,0.1250000000",
+      "k": [
+        -0.375,
+        -0.125,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.2500000000,0.0000000000",
+      "k": [
+        -0.375,
+        -0.25,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.2500000000,-0.1250000000",
+      "k": [
+        -0.375,
+        -0.25,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.2500000000,-0.2500000000",
+      "k": [
+        -0.375,
+        -0.25,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.2500000000,-0.3750000000",
+      "k": [
+        -0.375,
+        -0.25,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.2500000000,-0.5000000000",
+      "k": [
+        -0.375,
+        -0.25,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.2500000000,0.3750000000",
+      "k": [
+        -0.375,
+        -0.25,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.2500000000,0.2500000000",
+      "k": [
+        -0.375,
+        -0.25,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.2500000000,0.1250000000",
+      "k": [
+        -0.375,
+        -0.25,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.3750000000,0.0000000000",
+      "k": [
+        -0.375,
+        -0.375,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.3750000000,-0.1250000000",
+      "k": [
+        -0.375,
+        -0.375,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.3750000000,-0.2500000000",
+      "k": [
+        -0.375,
+        -0.375,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.3750000000,-0.3750000000",
+      "k": [
+        -0.375,
+        -0.375,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.3750000000,-0.5000000000",
+      "k": [
+        -0.375,
+        -0.375,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.3750000000,0.3750000000",
+      "k": [
+        -0.375,
+        -0.375,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.3750000000,0.2500000000",
+      "k": [
+        -0.375,
+        -0.375,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.3750000000,0.1250000000",
+      "k": [
+        -0.375,
+        -0.375,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.5000000000,0.0000000000",
+      "k": [
+        -0.375,
+        -0.5,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.5000000000,-0.1250000000",
+      "k": [
+        -0.375,
+        -0.5,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.5000000000,-0.2500000000",
+      "k": [
+        -0.375,
+        -0.5,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.5000000000,-0.3750000000",
+      "k": [
+        -0.375,
+        -0.5,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.5000000000,-0.5000000000",
+      "k": [
+        -0.375,
+        -0.5,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.5000000000,0.3750000000",
+      "k": [
+        -0.375,
+        -0.5,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.5000000000,0.2500000000",
+      "k": [
+        -0.375,
+        -0.5,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,-0.5000000000,0.1250000000",
+      "k": [
+        -0.375,
+        -0.5,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.3750000000,0.0000000000",
+      "k": [
+        -0.375,
+        0.375,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.3750000000,-0.1250000000",
+      "k": [
+        -0.375,
+        0.375,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.3750000000,-0.2500000000",
+      "k": [
+        -0.375,
+        0.375,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.3750000000,-0.3750000000",
+      "k": [
+        -0.375,
+        0.375,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.3750000000,-0.5000000000",
+      "k": [
+        -0.375,
+        0.375,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.3750000000,0.3750000000",
+      "k": [
+        -0.375,
+        0.375,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.3750000000,0.2500000000",
+      "k": [
+        -0.375,
+        0.375,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.3750000000,0.1250000000",
+      "k": [
+        -0.375,
+        0.375,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.2500000000,0.0000000000",
+      "k": [
+        -0.375,
+        0.25,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.2500000000,-0.1250000000",
+      "k": [
+        -0.375,
+        0.25,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.2500000000,-0.2500000000",
+      "k": [
+        -0.375,
+        0.25,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.2500000000,-0.3750000000",
+      "k": [
+        -0.375,
+        0.25,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.2500000000,-0.5000000000",
+      "k": [
+        -0.375,
+        0.25,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.2500000000,0.3750000000",
+      "k": [
+        -0.375,
+        0.25,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.2500000000,0.2500000000",
+      "k": [
+        -0.375,
+        0.25,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.2500000000,0.1250000000",
+      "k": [
+        -0.375,
+        0.25,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.1250000000,0.0000000000",
+      "k": [
+        -0.375,
+        0.125,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.1250000000,-0.1250000000",
+      "k": [
+        -0.375,
+        0.125,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.1250000000,-0.2500000000",
+      "k": [
+        -0.375,
+        0.125,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.1250000000,-0.3750000000",
+      "k": [
+        -0.375,
+        0.125,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.1250000000,-0.5000000000",
+      "k": [
+        -0.375,
+        0.125,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.1250000000,0.3750000000",
+      "k": [
+        -0.375,
+        0.125,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.1250000000,0.2500000000",
+      "k": [
+        -0.375,
+        0.125,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.3750000000,0.1250000000,0.1250000000",
+      "k": [
+        -0.375,
+        0.125,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,0.0000000000,-0.1250000000",
+      "k": [
+        -0.5,
+        0.0,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,0.0000000000,-0.3750000000",
+      "k": [
+        -0.5,
+        0.0,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.1250000000,0.0000000000",
+      "k": [
+        -0.5,
+        -0.125,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.1250000000,-0.1250000000",
+      "k": [
+        -0.5,
+        -0.125,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.1250000000,-0.2500000000",
+      "k": [
+        -0.5,
+        -0.125,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.1250000000,-0.3750000000",
+      "k": [
+        -0.5,
+        -0.125,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.1250000000,-0.5000000000",
+      "k": [
+        -0.5,
+        -0.125,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.1250000000,0.3750000000",
+      "k": [
+        -0.5,
+        -0.125,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.1250000000,0.2500000000",
+      "k": [
+        -0.5,
+        -0.125,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.1250000000,0.1250000000",
+      "k": [
+        -0.5,
+        -0.125,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.2500000000,-0.1250000000",
+      "k": [
+        -0.5,
+        -0.25,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.2500000000,-0.3750000000",
+      "k": [
+        -0.5,
+        -0.25,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.2500000000,0.3750000000",
+      "k": [
+        -0.5,
+        -0.25,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.2500000000,0.1250000000",
+      "k": [
+        -0.5,
+        -0.25,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.3750000000,0.0000000000",
+      "k": [
+        -0.5,
+        -0.375,
+        0.0
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.3750000000,-0.1250000000",
+      "k": [
+        -0.5,
+        -0.375,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.3750000000,-0.2500000000",
+      "k": [
+        -0.5,
+        -0.375,
+        -0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.3750000000,-0.3750000000",
+      "k": [
+        -0.5,
+        -0.375,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.3750000000,-0.5000000000",
+      "k": [
+        -0.5,
+        -0.375,
+        -0.5
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.3750000000,0.3750000000",
+      "k": [
+        -0.5,
+        -0.375,
+        0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.3750000000,0.2500000000",
+      "k": [
+        -0.5,
+        -0.375,
+        0.25
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.3750000000,0.1250000000",
+      "k": [
+        -0.5,
+        -0.375,
+        0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.5000000000,-0.1250000000",
+      "k": [
+        -0.5,
+        -0.5,
+        -0.125
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    },
+    {
+      "level": 8,
+      "key": "-0.5000000000,-0.5000000000,-0.3750000000",
+      "k": [
+        -0.5,
+        -0.5,
+        -0.375
+      ],
+      "test_pressure": 2.9181916079215215e-07,
+      "positive": 55296,
+      "negative": 0,
+      "perturbed": 0,
+      "method": "unperturbed SPD factor",
+      "internal_negative": 0,
+      "internal_positive": 36864
+    }
+  ],
+  "local": [
+    {
+      "stage": "G4-local",
+      "start": [
+        0.0,
+        0.0,
+        -0.5
+      ],
+      "start_pressure": 2.9416098708280744e-07,
+      "k": [
+        0.0,
+        0.0,
+        -0.5
+      ],
+      "pressure": 2.9416098708280744e-07,
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "iterations": 0
+    },
+    {
+      "stage": "G4-local",
+      "start": [
+        -0.5,
+        -0.5,
+        0.0
+      ],
+      "start_pressure": 2.944948133277695e-07,
+      "k": [
+        -0.5,
+        -0.5,
+        0.0
+      ],
+      "pressure": 2.944948133277695e-07,
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "iterations": 0
+    },
+    {
+      "stage": "G4-local",
+      "start": [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      "start_pressure": 2.9449481332776954e-07,
+      "k": [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      "pressure": 2.9449481332776954e-07,
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "iterations": 0
+    },
+    {
+      "stage": "G4-local",
+      "start": [
+        0.1588553409414596,
+        -0.04924655044955928,
+        -0.2489362445070996
+      ],
+      "start_pressure": 2.9466810206619597e-07,
+      "k": [
+        0.036720289774156645,
+        -0.05595070722363199,
+        0.0755956657769058
+      ],
+      "pressure": 2.9360962096802217e-07,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 3
+    },
+    {
+      "stage": "G4-local",
+      "start": [
+        -0.48452993566217706,
+        -0.1762251696227185,
+        -0.15434487481363135
+      ],
+      "start_pressure": 2.9539450614704803e-07,
+      "k": [
+        0.4721232652015239,
+        -0.0007353837430309484,
+        -0.0005233933081831843
+      ],
+      "pressure": 2.9449353158189e-07,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 5
+    },
+    {
+      "stage": "G4-local",
+      "start": [
+        -0.31033111833087956,
+        -0.4125173605774983,
+        -0.3701434331722089
+      ],
+      "start_pressure": 2.959593329208741e-07,
+      "k": [
+        0.0055554418047116805,
+        -0.005861370882616512,
+        0.0047514440874874
+      ],
+      "pressure": 2.932891518490265e-07,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 9
+    },
+    {
+      "stage": "G8-extra-local",
+      "start": [
+        -0.16695971527264475,
+        -0.1526930863524173,
+        -0.11155419066679839
+      ],
+      "start_pressure": 2.95023491896076e-07,
+      "k": [
+        -0.01841361687881593,
+        0.030142196903614638,
+        0.05057076952983386
+      ],
+      "pressure": 2.934114760774026e-07,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 2
+    },
+    {
+      "stage": "G8-extra-local",
+      "start": [
+        0.12571456756017885,
+        0.21083918108882682,
+        0.06689768594431922
+      ],
+      "start_pressure": 2.9493934033193697e-07,
+      "k": [
+        -0.0015778330747610037,
+        0.00019748978111988613,
+        -0.0048747283397337915
+      ],
+      "pressure": 2.9328640684283006e-07,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 6
+    },
+    {
+      "stage": "G8-extra-local",
+      "start": [
+        -0.38932103265517826,
+        -0.032988258436621676,
+        0.06380458935919142
+      ],
+      "start_pressure": 2.946321432482973e-07,
+      "k": [
+        -0.3792531370547829,
+        0.0072149586218577255,
+        0.011188547662445258
+      ],
+      "pressure": 2.944733116971424e-07,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 2
+    }
+  ],
+  "points": [
+    {
+      "k": [
+        0.0,
+        0.0,
+        -0.5
+      ],
+      "pressure": 2.9416098708280744e-07,
+      "residual": 1.233532057470407e-12,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.9416098708280744e-07
+      ]
+    },
+    {
+      "k": [
+        0.0,
+        -0.5,
+        0.0
+      ],
+      "pressure": 2.9466216667592127e-07,
+      "residual": 2.0040272680056522e-11,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.9466216667592127e-07
+      ]
+    },
+    {
+      "k": [
+        0.0,
+        -0.5,
+        -0.5
+      ],
+      "pressure": 2.956157208447281e-07,
+      "residual": 2.2984063858730697e-11,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.956157208447281e-07
+      ]
+    },
+    {
+      "k": [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      "pressure": 2.9449481332776954e-07,
+      "residual": 7.034676720067602e-12,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.9449481332776954e-07
+      ]
+    },
+    {
+      "k": [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      "pressure": 2.9541943524090855e-07,
+      "residual": 5.414459818117821e-12,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.9541943524090855e-07
+      ]
+    },
+    {
+      "k": [
+        -0.5,
+        -0.5,
+        0.0
+      ],
+      "pressure": 2.944948133277695e-07,
+      "residual": 4.4727740686798244e-12,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.944948133277695e-07
+      ]
+    },
+    {
+      "k": [
+        -0.5,
+        -0.5,
+        -0.5
+      ],
+      "pressure": 2.95419435240911e-07,
+      "residual": 9.102100921547807e-12,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.95419435240911e-07
+      ]
+    },
+    {
+      "k": [
+        -0.28151262173837743,
+        0.31036060783240227,
+        -0.3174412321469957
+      ],
+      "pressure": 2.951938377894339e-07,
+      "residual": 7.2065278595484996e-12,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.951938377894339e-07
+      ]
+    },
+    {
+      "k": [
+        -0.3531506977981651,
+        0.2842634080941766,
+        -0.1994026677564793
+      ],
+      "pressure": 2.9511657095742094e-07,
+      "residual": 1.1342649146441457e-11,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.9511657095742094e-07
+      ]
+    },
+    {
+      "k": [
+        -0.42303242153455,
+        0.4772735063918445,
+        -0.4207975819520211
+      ],
+      "pressure": 2.9551001565061107e-07,
+      "residual": 1.0375170688040138e-11,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.9551001565061107e-07
+      ]
+    },
+    {
+      "k": [
+        0.4488945678550944,
+        0.2767965562026178,
+        0.15269708948457827
+      ],
+      "pressure": 2.9548163550331354e-07,
+      "residual": 3.2507883719370957e-11,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.9548163550331354e-07
+      ]
+    },
+    {
+      "k": [
+        -0.3462043053136723,
+        -0.09570875614170271,
+        -0.4583778771987077
+      ],
+      "pressure": 2.956533247780019e-07,
+      "residual": 8.5745030361039e-12,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.956533247780019e-07
+      ]
+    },
+    {
+      "k": [
+        0.14132545531985818,
+        0.33402325120917775,
+        -0.07837885051543525
+      ],
+      "pressure": 2.951435694371191e-07,
+      "residual": 3.2134056500270135e-11,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.951435694371191e-07
+      ]
+    },
+    {
+      "k": [
+        0.2225478759088686,
+        -0.1759114502209318,
+        0.37936745904125224
+      ],
+      "pressure": 2.9508922377690536e-07,
+      "residual": 4.978367222031119e-12,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.9508922377690536e-07
+      ]
+    },
+    {
+      "k": [
+        0.4552934801242179,
+        0.14396052172436513,
+        -0.3637067146343358
+      ],
+      "pressure": 2.957669420400084e-07,
+      "residual": 1.7805742647165175e-11,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.957669420400084e-07
+      ]
+    },
+    {
+      "k": [
+        -0.362401378939079,
+        -0.0614545779325244,
+        0.14014133216535085
+      ],
+      "pressure": 2.949738940554712e-07,
+      "residual": 1.2937305202146504e-11,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.949738940554712e-07
+      ]
+    },
+    {
+      "k": [
+        -0.38945565401221494,
+        -0.24559266982017736,
+        0.1089120098094335
+      ],
+      "pressure": 2.9536611419866386e-07,
+      "residual": 2.8755782094611675e-11,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.9536611419866386e-07
+      ]
+    },
+    {
+      "k": [
+        -0.37908884015868116,
+        -0.23458692708039797,
+        0.18389146387522592
+      ],
+      "pressure": 2.955763015085235e-07,
+      "residual": 3.639770344136285e-11,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.955763015085235e-07
+      ]
+    },
+    {
+      "k": [
+        -0.4843232328735727,
+        0.03715636892964702,
+        -0.4264717639717004
+      ],
+      "pressure": 2.9545827097317574e-07,
+      "residual": 9.20438213205443e-12,
+      "source": "original-19",
+      "seed": 2026121301,
+      "branches": [
+        2.9545827097317574e-07
+      ]
+    },
+    {
+      "k": [
+        0.0,
+        0.0,
+        -0.5
+      ],
+      "pressure": 2.9416098708280744e-07,
+      "residual": 1.233532057470407e-12,
+      "source": "G4-local-start",
+      "seed": 2026121301,
+      "branches": [
+        2.9416098708280744e-07
+      ]
+    },
+    {
+      "k": [
+        -0.5,
+        -0.5,
+        0.0
+      ],
+      "pressure": 2.944948133277695e-07,
+      "residual": 4.4727740686798244e-12,
+      "source": "G4-local-start",
+      "seed": 2026121301,
+      "branches": [
+        2.944948133277695e-07
+      ]
+    },
+    {
+      "k": [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      "pressure": 2.9449481332776954e-07,
+      "residual": 7.034676720067602e-12,
+      "source": "G4-local-start",
+      "seed": 2026121301,
+      "branches": [
+        2.9449481332776954e-07
+      ]
+    },
+    {
+      "k": [
+        0.1588553409414596,
+        -0.04924655044955928,
+        -0.2489362445070996
+      ],
+      "pressure": 2.9466810206619597e-07,
+      "residual": 3.614309527840902e-12,
+      "source": "G4-local-start",
+      "seed": 2026121301,
+      "branches": [
+        2.9466810206619597e-07
+      ]
+    },
+    {
+      "k": [
+        0.22697354478971465,
+        0.02250346941902437,
+        0.10665938630106364
+      ],
+      "pressure": 2.9456638756433935e-07,
+      "residual": 8.294001815263429e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9456638756433935e-07
+      ]
+    },
+    {
+      "k": [
+        0.4750644802322488,
+        -0.3061821259288809,
+        -0.026496675961211136
+      ],
+      "pressure": 2.950479195864728e-07,
+      "residual": 9.602614482512116e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.950479195864728e-07
+      ]
+    },
+    {
+      "k": [
+        0.08525278632144984,
+        -0.03944760161602662,
+        0.08156196557830164
+      ],
+      "pressure": 2.937795801777547e-07,
+      "residual": 2.252495714997914e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.937795801777547e-07
+      ]
+    },
+    {
+      "k": [
+        -0.025960988726513978,
+        -0.08806300949655527,
+        0.06186704626857775
+      ],
+      "pressure": 2.9400346452328555e-07,
+      "residual": 4.14347443367548e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9400346452328555e-07
+      ]
+    },
+    {
+      "k": [
+        0.04883325225861557,
+        -0.05536784623068791,
+        0.07511240675021658
+      ],
+      "pressure": 2.93619923003379e-07,
+      "residual": 2.2250898734963954e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.93619923003379e-07
+      ]
+    },
+    {
+      "k": [
+        -0.41187378083646475,
+        -0.07753650720942545,
+        0.09349278501755287
+      ],
+      "pressure": 2.949158255665791e-07,
+      "residual": 1.2352360748189407e-11,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.949158255665791e-07
+      ]
+    },
+    {
+      "k": [
+        0.011721961371525591,
+        -0.057153596321439015,
+        0.07659299965523769
+      ],
+      "pressure": 2.936498173900847e-07,
+      "residual": 2.35747965803758e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.936498173900847e-07
+      ]
+    },
+    {
+      "k": [
+        0.036720289774156645,
+        -0.05595070722363199,
+        0.0755956657769058
+      ],
+      "pressure": 2.9360962096802217e-07,
+      "residual": 2.2119209705960576e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9360962096802217e-07
+      ]
+    },
+    {
+      "k": [
+        -0.48452993566217706,
+        -0.1762251696227185,
+        -0.15434487481363135
+      ],
+      "pressure": 2.9539450614704803e-07,
+      "residual": 2.652613119952706e-11,
+      "source": "G4-local-start",
+      "seed": 2026121301,
+      "branches": [
+        2.9539450614704803e-07
+      ]
+    },
+    {
+      "k": [
+        0.379756860787952,
+        0.296332404430496,
+        -0.28355714776003316
+      ],
+      "pressure": 2.958431815124533e-07,
+      "residual": 2.4378386568707622e-11,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.958431815124533e-07
+      ]
+    },
+    {
+      "k": [
+        0.4858025795706119,
+        -0.07292206968003612,
+        0.03601303401241429
+      ],
+      "pressure": 2.9475616833638505e-07,
+      "residual": 1.3248225649969565e-11,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9475616833638505e-07
+      ]
+    },
+    {
+      "k": [
+        0.44378909502736463,
+        0.1709158422100545,
+        0.23286835452324506
+      ],
+      "pressure": 2.95608267590818e-07,
+      "residual": 3.200725234040219e-11,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.95608267590818e-07
+      ]
+    },
+    {
+      "k": [
+        0.4800246467804967,
+        -0.03938809643550062,
+        0.06308569469870728
+      ],
+      "pressure": 2.9466645184956443e-07,
+      "residual": 8.5267450500486e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9466645184956443e-07
+      ]
+    },
+    {
+      "k": [
+        0.46528076496932536,
+        0.05069807797403025,
+        0.05137805867239176
+      ],
+      "pressure": 2.946884620153062e-07,
+      "residual": 9.370663779186524e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.946884620153062e-07
+      ]
+    },
+    {
+      "k": [
+        0.47331160861265853,
+        0.0016290478248047746,
+        0.057755089875202614
+      ],
+      "pressure": 2.9457056481011137e-07,
+      "residual": 7.475261625661782e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9457056481011137e-07
+      ]
+    },
+    {
+      "k": [
+        0.47385110202750724,
+        0.0013679758802398467,
+        0.0029704466678641683
+      ],
+      "pressure": 2.9449408378381774e-07,
+      "residual": 7.022469937012871e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9449408378381774e-07
+      ]
+    },
+    {
+      "k": [
+        0.4721232652015239,
+        -0.0007353837430309484,
+        -0.0005233933081831843
+      ],
+      "pressure": 2.9449353158189e-07,
+      "residual": 7.0063676555491206e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9449353158189e-07
+      ]
+    },
+    {
+      "k": [
+        -0.31033111833087956,
+        -0.4125173605774983,
+        -0.3701434331722089
+      ],
+      "pressure": 2.959593329208741e-07,
+      "residual": 2.369170127882294e-11,
+      "source": "G4-local-start",
+      "seed": 2026121301,
+      "branches": [
+        2.959593329208741e-07
+      ]
+    },
+    {
+      "k": [
+        0.40677378460141056,
+        0.03751246615980919,
+        0.4156702677623414
+      ],
+      "pressure": 2.95440654308818e-07,
+      "residual": 9.505740392369197e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.95440654308818e-07
+      ]
+    },
+    {
+      "k": [
+        0.27519339633057127,
+        -0.16236822689096053,
+        -0.4410749284994573
+      ],
+      "pressure": 2.9538806401254177e-07,
+      "residual": 7.911931112054991e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9538806401254177e-07
+      ]
+    },
+    {
+      "k": [
+        -0.2511281567527863,
+        0.03810900090596192,
+        0.13194428645334355
+      ],
+      "pressure": 2.946710872577618e-07,
+      "residual": 9.031130880200768e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.946710872577618e-07
+      ]
+    },
+    {
+      "k": [
+        -0.024132467694699677,
+        0.36756263110937937,
+        -0.0541075133951594
+      ],
+      "pressure": 2.947102305076717e-07,
+      "residual": 1.9737182825018672e-11,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.947102305076717e-07
+      ]
+    },
+    {
+      "k": [
+        -0.1558239484708519,
+        0.16746596554785143,
+        0.08945587827422585
+      ],
+      "pressure": 2.9428802560798755e-07,
+      "residual": 4.220937205340365e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9428802560798755e-07
+      ]
+    },
+    {
+      "k": [
+        -0.10584198220427687,
+        0.06006864950858315,
+        0.17739826974038841
+      ],
+      "pressure": 2.942018062364142e-07,
+      "residual": 3.5424450354879737e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.942018062364142e-07
+      ]
+    },
+    {
+      "k": [
+        -0.015356481426953117,
+        -0.1861717849179314,
+        -0.41498650970772566
+      ],
+      "pressure": 2.951676950969116e-07,
+      "residual": 6.294710701511776e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.951676950969116e-07
+      ]
+    },
+    {
+      "k": [
+        0.16237184432513674,
+        -0.010989736208767198,
+        -0.0019246376102763918
+      ],
+      "pressure": 2.941106088981181e-07,
+      "residual": 2.6928931470097413e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.941106088981181e-07
+      ]
+    },
+    {
+      "k": [
+        -0.3553195173660688,
+        0.42575452281711534,
+        0.06122506221126045
+      ],
+      "pressure": 2.947779466737961e-07,
+      "residual": 5.453726553078405e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.947779466737961e-07
+      ]
+    },
+    {
+      "k": [
+        0.10481948150520592,
+        -0.18477873143358536,
+        0.00509578943379374
+      ],
+      "pressure": 2.9429344242849154e-07,
+      "residual": 5.810122233287294e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9429344242849154e-07
+      ]
+    },
+    {
+      "k": [
+        0.1399549789841199,
+        -0.07868121424407448,
+        0.0008098455624772072
+      ],
+      "pressure": 2.9399635752782665e-07,
+      "residual": 2.0542585029760296e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9399635752782665e-07
+      ]
+    },
+    {
+      "k": [
+        0.11676555064803651,
+        -0.1487055755891511,
+        0.0036385685175464033
+      ],
+      "pressure": 2.9405731918981033e-07,
+      "residual": 3.0611185473108614e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9405731918981033e-07
+      ]
+    },
+    {
+      "k": [
+        0.1306405866008986,
+        -0.10680758150504133,
+        0.001946045867422086
+      ],
+      "pressure": 2.93947301470668e-07,
+      "residual": 1.9775075846403974e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.93947301470668e-07
+      ]
+    },
+    {
+      "k": [
+        -0.09571104193409052,
+        -0.11733584910329498,
+        0.2902120225906515
+      ],
+      "pressure": 2.950763841138065e-07,
+      "residual": 7.010334450207044e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.950763841138065e-07
+      ]
+    },
+    {
+      "k": [
+        -0.44404927379662507,
+        0.39998250220489595,
+        -0.39314547297380287
+      ],
+      "pressure": 2.954422915208377e-07,
+      "residual": 1.062762428809565e-11,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.954422915208377e-07
+      ]
+    },
+    {
+      "k": [
+        -0.39077337822160985,
+        -0.27012008157896616,
+        -0.46663394859128715
+      ],
+      "pressure": 2.9601920290679397e-07,
+      "residual": 3.1500417472065374e-11,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9601920290679397e-07
+      ]
+    },
+    {
+      "k": [
+        0.07031956286522822,
+        -0.1257007793438163,
+        0.06342464239634005
+      ],
+      "pressure": 2.9403346399973325e-07,
+      "residual": 3.633180673563057e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9403346399973325e-07
+      ]
+    },
+    {
+      "k": [
+        0.11081016898363982,
+        -0.1130186830425437,
+        0.022157013258057745
+      ],
+      "pressure": 2.93900301302081e-07,
+      "residual": 1.756202269647977e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.93900301302081e-07
+      ]
+    },
+    {
+      "k": [
+        -0.03147893108579414,
+        -0.04144995492478998,
+        -0.1414293030213507
+      ],
+      "pressure": 2.9393362446693454e-07,
+      "residual": 2.7476875899181327e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9393362446693454e-07
+      ]
+    },
+    {
+      "k": [
+        0.04240609281106611,
+        -0.07861272554227128,
+        -0.05648548876147075
+      ],
+      "pressure": 2.9370408594533735e-07,
+      "residual": 2.6590726544019e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9370408594533735e-07
+      ]
+    },
+    {
+      "k": [
+        -0.47210161608432877,
+        0.2732819299133773,
+        -0.17364935220324185
+      ],
+      "pressure": 2.954471443523168e-07,
+      "residual": 2.75588796629379e-11,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.954471443523168e-07
+      ]
+    },
+    {
+      "k": [
+        -0.34765098855327636,
+        0.26956383408955986,
+        -0.08666070302221485
+      ],
+      "pressure": 2.9481227778695457e-07,
+      "residual": 5.0417652243092354e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9481227778695457e-07
+      ]
+    },
+    {
+      "k": [
+        -0.027936500841564182,
+        -0.01582283292479758,
+        -0.061927263661957
+      ],
+      "pressure": 2.935030224512592e-07,
+      "residual": 2.1840474728791654e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.935030224512592e-07
+      ]
+    },
+    {
+      "k": [
+        -0.0056205873789840766,
+        0.0067979873150356696,
+        -0.007581106013937244
+      ],
+      "pressure": 2.9329076867913496e-07,
+      "residual": 2.7217075376898314e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9329076867913496e-07
+      ]
+    },
+    {
+      "k": [
+        0.0055554418047116805,
+        -0.005861370882616512,
+        0.0047514440874874
+      ],
+      "pressure": 2.932891518490265e-07,
+      "residual": 2.813196333051279e-12,
+      "source": "G4-local",
+      "seed": 2026121301,
+      "branches": [
+        2.932891518490265e-07
+      ]
+    },
+    {
+      "k": [
+        -0.16695971527264475,
+        -0.1526930863524173,
+        -0.11155419066679839
+      ],
+      "pressure": 2.95023491896076e-07,
+      "residual": 2.0719688956648552e-11,
+      "source": "G8-extra-local-start",
+      "seed": 2026121301,
+      "branches": [
+        2.95023491896076e-07
+      ]
+    },
+    {
+      "k": [
+        0.3153586698938966,
+        0.49289332380296225,
+        0.48054982245338795
+      ],
+      "pressure": 2.959137886285113e-07,
+      "residual": 1.6869849857872554e-11,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.959137886285113e-07
+      ]
+    },
+    {
+      "k": [
+        -0.06652058984043385,
+        -0.018254639838425568,
+        0.011746954534538112
+      ],
+      "pressure": 2.9368176040769766e-07,
+      "residual": 2.769304766357373e-12,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9368176040769766e-07
+      ]
+    },
+    {
+      "k": [
+        -0.003338162171958148,
+        0.06631546554809975,
+        0.08931100793105695
+      ],
+      "pressure": 2.9378426979261923e-07,
+      "residual": 2.672570829338215e-12,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9378426979261923e-07
+      ]
+    },
+    {
+      "k": [
+        -0.03803407081037824,
+        0.019874757928749265,
+        0.04671759375596529
+      ],
+      "pressure": 2.9342558401883163e-07,
+      "residual": 2.136530556897832e-12,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9342558401883163e-07
+      ]
+    },
+    {
+      "k": [
+        0.19497156938868032,
+        0.14180726774162355,
+        0.092476559941019
+      ],
+      "pressure": 2.949937279589908e-07,
+      "residual": 2.0350006378857603e-11,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.949937279589908e-07
+      ]
+    },
+    {
+      "k": [
+        -0.01841361687881593,
+        0.030142196903614638,
+        0.05057076952983386
+      ],
+      "pressure": 2.934114760774026e-07,
+      "residual": 2.147042045032355e-12,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.934114760774026e-07
+      ]
+    },
+    {
+      "k": [
+        0.12571456756017885,
+        0.21083918108882682,
+        0.06689768594431922
+      ],
+      "pressure": 2.9493934033193697e-07,
+      "residual": 2.3284761448592132e-11,
+      "source": "G8-extra-local-start",
+      "seed": 2026121301,
+      "branches": [
+        2.9493934033193697e-07
+      ]
+    },
+    {
+      "k": [
+        0.40622301770299074,
+        -0.231113750777172,
+        -0.4688350045825417
+      ],
+      "pressure": 2.9576298601540766e-07,
+      "residual": 1.1021182456139672e-11,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9576298601540766e-07
+      ]
+    },
+    {
+      "k": [
+        -0.018791936355149863,
+        0.12207500714993691,
+        -0.04070171276516649
+      ],
+      "pressure": 2.940270194410865e-07,
+      "residual": 4.5984334989526514e-12,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.940270194410865e-07
+      ]
+    },
+    {
+      "k": [
+        -0.26311950178830323,
+        0.24202919453133676,
+        0.10449955105475373
+      ],
+      "pressure": 2.945784977743448e-07,
+      "residual": 6.335447365346873e-12,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.945784977743448e-07
+      ]
+    },
+    {
+      "k": [
+        -0.43378894752132746,
+        -0.1714300087892514,
+        -0.32578654936112633
+      ],
+      "pressure": 2.957835273412126e-07,
+      "residual": 2.1910025366485592e-11,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.957835273412126e-07
+      ]
+    },
+    {
+      "k": [
+        -0.07831113665986067,
+        0.07998028510595878,
+        -0.08158880601316143
+      ],
+      "pressure": 2.9381635625114276e-07,
+      "residual": 2.3305789137809963e-12,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9381635625114276e-07
+      ]
+    },
+    {
+      "k": [
+        -0.04958395691146583,
+        0.06554215460721258,
+        -0.06835636697880249
+      ],
+      "pressure": 2.936529214392994e-07,
+      "residual": 2.3040961988523136e-12,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.936529214392994e-07
+      ]
+    },
+    {
+      "k": [
+        0.3832155349746602,
+        -0.32658609534890537,
+        0.1017219587735041
+      ],
+      "pressure": 2.9480625214873146e-07,
+      "residual": 6.48919135328646e-12,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9480625214873146e-07
+      ]
+    },
+    {
+      "k": [
+        0.04286396172339513,
+        -0.018218203771192654,
+        -0.032026871414515656
+      ],
+      "pressure": 2.93420802324739e-07,
+      "residual": 2.1527211855168175e-12,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.93420802324739e-07
+      ]
+    },
+    {
+      "k": [
+        0.0013611002064769506,
+        0.005929280102248802,
+        -0.018190634749031487
+      ],
+      "pressure": 2.9329879677378936e-07,
+      "residual": 2.5427451915019906e-12,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9329879677378936e-07
+      ]
+    },
+    {
+      "k": [
+        -0.0015778330747610037,
+        0.00019748978111988613,
+        -0.0048747283397337915
+      ],
+      "pressure": 2.9328640684283006e-07,
+      "residual": 2.8424920699779247e-12,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9328640684283006e-07
+      ]
+    },
+    {
+      "k": [
+        -0.38932103265517826,
+        -0.032988258436621676,
+        0.06380458935919142
+      ],
+      "pressure": 2.946321432482973e-07,
+      "residual": 8.513903708733169e-12,
+      "source": "G8-extra-local-start",
+      "seed": 2026121301,
+      "branches": [
+        2.946321432482973e-07
+      ]
+    },
+    {
+      "k": [
+        -0.308562186481151,
+        -0.2203821048509229,
+        0.486613764831206
+      ],
+      "pressure": 2.959603088512107e-07,
+      "residual": 2.6723611438199333e-11,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.959603088512107e-07
+      ]
+    },
+    {
+      "k": [
+        -0.374189101667968,
+        0.11927122542653157,
+        -0.04434469876198288
+      ],
+      "pressure": 2.9487729113043706e-07,
+      "residual": 1.4305439925039364e-11,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.9487729113043706e-07
+      ]
+    },
+    {
+      "k": [
+        -0.38518890191354993,
+        0.008589785668071448,
+        0.03427187482933791
+      ],
+      "pressure": 2.945020423007619e-07,
+      "residual": 6.8722745181597115e-12,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.945020423007619e-07
+      ]
+    },
+    {
+      "k": [
+        -0.3792531370547829,
+        0.0072149586218577255,
+        0.011188547662445258
+      ],
+      "pressure": 2.944733116971424e-07,
+      "residual": 6.636796034436131e-12,
+      "source": "G8-extra-local",
+      "seed": 2026121301,
+      "branches": [
+        2.944733116971424e-07
+      ]
+    },
+    {
+      "k": [
+        -0.0015778330999999812,
+        0.00019748980000000582,
+        -0.00487472830000002
+      ],
+      "pressure": 2.932864068428249e-07,
+      "residual": 1.4364261877475728e-12,
+      "source": "competing-four",
+      "seed": 2026121301,
+      "branches": [
+        2.932864068428249e-07,
+        2.9696647571418395e-07,
+        2.976791802458352e-07,
+        2.989613075191082e-07
+      ]
+    },
+    {
+      "k": [
+        -0.0015778330999999812,
+        0.00019748980000000582,
+        -0.00487472830000002
+      ],
+      "pressure": 2.9328640684282583e-07,
+      "residual": 7.232497119853149e-12,
+      "source": "competing-four",
+      "seed": 2026121302,
+      "branches": [
+        2.9328640684282583e-07,
+        2.9696647571418585e-07,
+        2.9767918024583463e-07,
+        2.989613075191108e-07
+      ]
+    },
+    {
+      "k": [
+        -0.11081016900000001,
+        0.11301868299999995,
+        -0.022157013299999972
+      ],
+      "pressure": 2.9390030130201503e-07,
+      "residual": 1.4213255289055797e-12,
+      "source": "competing-four",
+      "seed": 2026121301,
+      "branches": [
+        2.9390030130201503e-07,
+        2.9698448125302203e-07,
+        2.9782155093342783e-07,
+        2.993273918136838e-07
+      ]
+    },
+    {
+      "k": [
+        -0.11081016900000001,
+        0.11301868299999995,
+        -0.022157013299999972
+      ],
+      "pressure": 2.939003013020172e-07,
+      "residual": 3.727442045058124e-11,
+      "source": "competing-four",
+      "seed": 2026121302,
+      "branches": [
+        2.939003013020172e-07,
+        2.9698448125302076e-07,
+        2.9782155093342847e-07,
+        2.993273918136863e-07
+      ]
+    }
+  ],
+  "baseline_pressure": 3.0034000091745934e-07,
+  "best": {
+    "pressure": 2.932855887358313e-07,
+    "kind": "free_cell",
+    "k": null,
+    "mode_class": "core",
+    "mode": {
+      "patch_energy_fraction": 0.9682449266608627,
+      "patch_cell_energy_fraction": 0.9281290682494967,
+      "core_energy_fraction": 0.7863606684455304,
+      "boundary_energy_fraction": 0.20114554922054256,
+      "matrix_far_energy_fraction": 0.012493782333927115,
+      "participation_fraction": 0.04566412990046546,
+      "energy_ipr": 0.04277153652674967,
+      "macro_elastic_fraction": 4.869468907998121e-08,
+      "location": "patch-interior",
+      "tile_energy": [
+        7.087482162358026e-06,
+        5.897781274245991e-06,
+        4.193350413748039e-06,
+        3.449548188315368e-05,
+        3.266110957321047e-05,
+        8.24076521888564e-06,
+        5.1793002645181536e-06,
+        7.052577905277134e-06,
+        1.0764248689517876e-05,
+        1.0076163207578726e-05,
+        1.3341210214586206e-05,
+        6.290913435546793e-05,
+        4.4061096752238834e-05,
+        2.475418946681858e-05,
+        1.1161834800377587e-05,
+        1.208574371955503e-05,
+        1.373346819515538e-05,
+        1.3526334024939173e-05,
+        2.2541228742487628e-05,
+        5.987720952061164e-05,
+        5.201926231642805e-05,
+        3.6361198387103084e-05,
+        1.4521820330558103e-05,
+        1.3040445840054213e-05,
+        1.1858671034306464e-05,
+        1.0694324993829467e-05,
+        1.8849029360258604e-05,
+        3.9679780712323434e-05,
+        3.645043797321892e-05,
+        3.537058742375024e-05,
+        1.0861487930774821e-05,
+        1.1168352084002367e-05,
+        7.469830093681153e-06,
+        5.517879712110943e-06,
+        5.459767628743012e-06,
+        2.3459096591529873e-05,
+        2.387475472353588e-05,
+        8.61615593466885e-06,
+        5.262975678150009e-06,
+        7.287547254965793e-06,
+        1.4459367538960404e-05,
+        1.3543192463109212e-05,
+        1.4885528560497017e-05,
+        3.71063977312651e-05,
+        4.929985710833474e-05,
+        2.745225076427557e-05,
+        8.916471239194717e-06,
+        1.3207883303050983e-05,
+        1.713927436180457e-05,
+        1.3814126993165977e-05,
+        1.0738647193870152e-05,
+        3.7674444345437024e-05,
+        4.50905309037906e-05,
+        1.899059286991418e-05,
+        9.723323185064307e-06,
+        1.526508116861661e-05,
+        1.2659265108098179e-05,
+        1.0553432909538853e-05,
+        9.95007256017453e-06,
+        6.001106674508058e-05,
+        6.343606409633252e-05,
+        2.00161525584603e-05,
+        8.39104587839323e-06,
+        1.2284830377498038e-05,
+        1.262983629935758e-05,
+        1.1728885089737014e-05,
+        2.0418983928866764e-05,
+        5.6678001005614525e-05,
+        5.820875715165419e-05,
+        2.8385016842544703e-05,
+        9.554153505259783e-06,
+        1.0676343223950669e-05,
+        4.503241220061845e-06,
+        8.739327830487138e-06,
+        2.616316834075679e-05,
+        6.32780984000316e-05,
+        4.973269754810775e-05,
+        1.9069343695390148e-05,
+        8.68739501650493e-06,
+        4.566817917584115e-06,
+        1.1594256821148318e-05,
+        1.990332573156103e-05,
+        7.37494332218918e-05,
+        0.000956004685801269,
+        0.0006518337549473063,
+        9.373192741195726e-05,
+        2.7635192438190236e-05,
+        1.0982939346513645e-05,
+        1.0312277210076385e-05,
+        1.5755533935783022e-05,
+        5.716261827173836e-05,
+        0.00015828979513992183,
+        0.0005997217662736392,
+        0.00019604717379899234,
+        4.012503610512542e-05,
+        1.2060391851351573e-05,
+        4.941729296858742e-06,
+        8.100076820634925e-06,
+        3.095084188887862e-05,
+        3.0996744587932746e-05,
+        1.582188675869425e-05,
+        1.215680670052496e-05,
+        7.815181962233801e-06,
+        5.1252098316989126e-06,
+        1.2295265158847954e-05,
+        1.0577572681295437e-05,
+        1.7172002438475536e-05,
+        4.31834056016619e-05,
+        3.502602257600786e-05,
+        2.6071802224921158e-05,
+        1.2989433472047856e-05,
+        1.2167140643353928e-05,
+        1.0015035220656842e-05,
+        8.664448571181305e-06,
+        1.64253798963985e-05,
+        2.272042936387073e-05,
+        3.0295356770190343e-05,
+        2.0156682967742885e-05,
+        5.929013710494301e-06,
+        8.707376004136794e-06,
+        9.872040482486927e-06,
+        7.127592647309067e-06,
+        1.0434365697714995e-05,
+        3.9244675325072765e-05,
+        3.266193420898409e-05,
+        1.5150299429796374e-05,
+        9.424242547872942e-06,
+        9.593115646997523e-06,
+        1.3547355664636293e-05,
+        1.3067516774025241e-05,
+        2.6736435421035727e-05,
+        4.39815133381807e-05,
+        6.723337378629167e-05,
+        3.178822679146889e-05,
+        1.2069406853950624e-05,
+        1.3030024066557844e-05,
+        9.347522785848622e-06,
+        1.7393729282571525e-05,
+        6.800474489725969e-05,
+        0.000380890342214114,
+        0.0004151400735582176,
+        0.00011518280246375912,
+        2.9183871457395837e-05,
+        1.2896762508882363e-05,
+        1.641089365494651e-05,
+        2.776634101758355e-05,
+        0.00018384234643123307,
+        0.007452244026209276,
+        0.007204664228472867,
+        0.0004169470627097154,
+        3.813586295944586e-05,
+        1.5673384142234556e-05,
+        2.600743106346727e-05,
+        4.349030109709618e-05,
+        0.0003111200792942549,
+        0.01702121445903776,
+        0.049644475929276836,
+        0.0028041961056620214,
+        5.6671210037660936e-05,
+        2.345315432163872e-05,
+        1.243364967123852e-05,
+        1.721675483422735e-05,
+        0.00010040045454842165,
+        0.006096120042845512,
+        0.008137415866804245,
+        0.0016527317919263615,
+        4.367903126371837e-05,
+        1.2771417660104777e-05,
+        1.2873553901325184e-05,
+        2.1118466540214925e-05,
+        7.754732960239011e-05,
+        0.0005798555737098155,
+        0.0007548639149145433,
+        0.00015633429545455733,
+        3.46103962578667e-05,
+        1.3997900586793977e-05,
+        1.4932702382537967e-05,
+        1.2291428659746477e-05,
+        1.979550825375012e-05,
+        4.371558711610357e-05,
+        5.3065531649914455e-05,
+        2.6203544952968178e-05,
+        1.643694371996088e-05,
+        1.5395344344998988e-05,
+        1.0846335934241902e-05,
+        9.127717440398713e-06,
+        1.2378336488565553e-05,
+        3.347163455697224e-05,
+        5.389822398719236e-05,
+        1.9670466109443712e-05,
+        8.639602050000153e-06,
+        1.0825601692279936e-05,
+        9.89025132412077e-06,
+        8.896490143814542e-06,
+        1.4730175904943163e-05,
+        3.596314480610916e-05,
+        4.775385000126475e-05,
+        2.8839891883024502e-05,
+        9.876413424158665e-06,
+        1.0960942604007465e-05,
+        9.47320182627209e-06,
+        2.0200080032682e-05,
+        8.081599818036605e-05,
+        0.00023809676172776868,
+        0.00022142522029117338,
+        6.896486602794213e-05,
+        2.0052561637944116e-05,
+        9.406381497668531e-06,
+        2.486739295705646e-05,
+        3.6732816067518486e-05,
+        0.0005134160318529562,
+        0.03070512882647885,
+        0.03421495101208503,
+        0.0008112455771224008,
+        6.474305903004325e-05,
+        2.4700275821181657e-05,
+        1.065483520251759e-05,
+        2.285316215141516e-05,
+        0.0008275106164847327,
+        0.0420419882195751,
+        0.07092314534657523,
+        0.0034687163316293795,
+        4.1775337997123365e-05,
+        1.3525042733960124e-05,
+        1.0855720053767627e-05,
+        2.326950064900324e-05,
+        0.000747954158632074,
+        0.04032012336288725,
+        0.05978316620446071,
+        0.005561556946683636,
+        9.952226782852696e-05,
+        1.0388005879623089e-05,
+        2.4723933530008087e-05,
+        3.638299881151037e-05,
+        0.00017145708016242357,
+        0.008453611743540722,
+        0.03251493534133305,
+        0.002397444520752651,
+        5.707423496345671e-05,
+        2.1195834560228287e-05,
+        9.651543789800349e-06,
+        1.1289025431428691e-05,
+        3.652332746707327e-05,
+        7.305378530712907e-05,
+        0.00014646272303533878,
+        0.00010681627249278798,
+        2.8951379490190633e-05,
+        1.0659564574863103e-05,
+        1.1763566538754397e-05,
+        8.63680778037648e-06,
+        1.3483160308072251e-05,
+        4.8406634216570466e-05,
+        5.7717137230213876e-05,
+        2.426999631679319e-05,
+        1.0703540098868133e-05,
+        1.2113389957003118e-05,
+        7.037554750586232e-06,
+        5.762239078269767e-06,
+        8.56491816189423e-06,
+        2.853555005612325e-05,
+        4.124773098592118e-05,
+        1.1992229551907017e-05,
+        5.2011352549240615e-06,
+        7.1106845156335936e-06,
+        4.9108260420868445e-06,
+        6.629475417896337e-06,
+        1.694515281201246e-05,
+        3.594628163512487e-05,
+        4.4914876520448356e-05,
+        2.3576883623038576e-05,
+        7.31482490860691e-06,
+        5.227003641270228e-06,
+        1.1472604438789637e-05,
+        2.3684459111440945e-05,
+        0.00020466159025146522,
+        0.002830993434496437,
+        0.0038237191602908858,
+        0.00016254393825777263,
+        2.8614058933091708e-05,
+        1.298199358573615e-05,
+        1.839589453554982e-05,
+        2.5454339509657462e-05,
+        0.0010647829299401737,
+        0.032424648643326295,
+        0.07508405974962554,
+        0.003212678344659889,
+        6.358999680980304e-05,
+        1.1787757801489344e-05,
+        5.020543825508636e-06,
+        2.9989632667327446e-05,
+        0.0008508375655363166,
+        0.015841444528847188,
+        0.022487168489196414,
+        0.003365742841851825,
+        0.00011785366199589094,
+        4.9019926451751725e-06,
+        1.830619027596981e-05,
+        2.3356517425642434e-05,
+        0.0008808876758402582,
+        0.023551292736862486,
+        0.0885987432647467,
+        0.0040534495221295425,
+        8.22541986613251e-05,
+        1.5771400176919714e-05,
+        1.1904420325275704e-05,
+        1.673725573625246e-05,
+        6.271021168111186e-05,
+        0.0013187976326984531,
+        0.005186224713635168,
+        0.00033418458834354544,
+        3.845426477328145e-05,
+        1.099527452284462e-05,
+        5.31494448590335e-06,
+        5.8812652848124255e-06,
+        1.841282970227735e-05,
+        3.537920792664399e-05,
+        2.894528480260686e-05,
+        1.2916319606428406e-05,
+        7.247170186855745e-06,
+        6.065393978799141e-06,
+        1.3395029726936786e-05,
+        9.904994083833715e-06,
+        1.4924781944529156e-05,
+        4.9302960271437484e-05,
+        6.890856304976076e-05,
+        2.217482809789426e-05,
+        1.2149486882913459e-05,
+        1.316863723787755e-05,
+        1.2119601246454439e-05,
+        1.0524996326597335e-05,
+        1.5990702773082205e-05,
+        3.375728436917643e-05,
+        6.049406365906323e-05,
+        2.7307014180336147e-05,
+        1.070097687419879e-05,
+        1.1135370368206518e-05,
+        1.1694457159811358e-05,
+        2.1700960185603653e-05,
+        6.886258220477401e-05,
+        0.0003377149435185567,
+        0.00021252132759471217,
+        9.331690489846421e-05,
+        2.5663604957233245e-05,
+        1.315296027604087e-05,
+        2.250159330430554e-05,
+        3.540291929895969e-05,
+        0.0004083760633983183,
+        0.018540836321569807,
+        0.01747323361193567,
+        0.0007121690797065077,
+        6.368747940402507e-05,
+        2.1082698463609675e-05,
+        1.1208208386963452e-05,
+        2.5770708536852747e-05,
+        0.0011793958558739665,
+        0.047180757856432214,
+        0.042508584121693026,
+        0.004835737448139403,
+        5.1737325021712814e-05,
+        1.4991162409530319e-05,
+        1.8092976531081217e-05,
+        3.2912678484696255e-05,
+        0.0008154512491100627,
+        0.03732992026589502,
+        0.045329254020079146,
+        0.0042814508457248695,
+        3.8055217470416526e-05,
+        1.8641852610390157e-05,
+        2.033081998633794e-05,
+        3.182960641256925e-05,
+        0.0002261358034508027,
+        0.006146643831965953,
+        0.012090459751405552,
+        0.0012525225276655526,
+        5.277141034101612e-05,
+        1.977113363792372e-05,
+        1.0320916333934944e-05,
+        1.4828091171132328e-05,
+        4.034351767697652e-05,
+        0.00010093882251519438,
+        7.485235986915542e-05,
+        7.554489786552994e-05,
+        2.4677994752571406e-05,
+        1.3968220798299438e-05,
+        1.745787138411382e-05,
+        1.3134642067280972e-05,
+        1.263190914081242e-05,
+        4.430433274824916e-05,
+        5.335693046483764e-05,
+        2.097734725603285e-05,
+        1.210522117114771e-05,
+        1.6815170394016758e-05,
+        9.058786218232695e-06,
+        5.653377934497064e-06,
+        1.3797930528710802e-05,
+        3.898749489915684e-05,
+        2.329973746967751e-05,
+        2.005189280404185e-05,
+        1.0074228346415885e-05,
+        9.27838308062686e-06,
+        1.5002204139295887e-05,
+        1.3763411080079531e-05,
+        1.6504459443512318e-05,
+        2.9887655140037174e-05,
+        4.514377024740241e-05,
+        2.2935713042352427e-05,
+        1.0371546043109796e-05,
+        1.3338657140862982e-05,
+        9.889134245638875e-06,
+        1.9021911965646005e-05,
+        6.95020152758088e-05,
+        9.068034150210054e-05,
+        5.653083780316303e-05,
+        4.413030827044229e-05,
+        1.3595769502885908e-05,
+        9.141533234715583e-06,
+        8.771852439492693e-06,
+        2.523135526477381e-05,
+        0.00010871636860423663,
+        0.00044959422378198875,
+        0.0008421523861066544,
+        0.00011415077136957723,
+        2.437824991652409e-05,
+        1.0698915892434733e-05,
+        1.9923734935516872e-05,
+        3.3960369210976333e-05,
+        0.0003463432316107047,
+        0.00879701746695833,
+        0.010923473139638123,
+        0.0008208200962961742,
+        5.828273859909658e-05,
+        2.059177951856164e-05,
+        5.658812073299178e-06,
+        1.2878363778758191e-05,
+        5.0339483630839864e-05,
+        0.0003610397889442735,
+        0.0004781788054363669,
+        4.6828657170552154e-05,
+        1.9251777404719177e-05,
+        6.741675382939224e-06,
+        1.128366054904452e-05,
+        1.2916922026934564e-05,
+        3.209058755621792e-05,
+        7.68328999182578e-05,
+        6.825734394689541e-05,
+        4.686474141739663e-05,
+        2.103097779290718e-05,
+        1.1692806065743371e-05,
+        1.1825263156211905e-05,
+        9.902107908634984e-06,
+        1.0651448416597596e-05,
+        5.609309350683955e-05,
+        6.215889500246684e-05,
+        1.8882631158458485e-05,
+        7.975325972395746e-06,
+        1.1752951123585094e-05,
+        1.047809826058424e-05,
+        9.7263353928191e-06,
+        1.0583698406190108e-05,
+        3.53085546976458e-05,
+        4.217742493353809e-05,
+        1.951402754889038e-05,
+        6.8086733141675695e-06,
+        9.597105942317168e-06,
+        1.1385555776286823e-05,
+        9.090550704480894e-06,
+        1.1413722933800855e-05,
+        2.974315857989008e-05,
+        3.4983055762719685e-05,
+        1.4424641728959937e-05,
+        7.709248429622496e-06,
+        1.0444822580334262e-05,
+        1.4343059715778908e-05,
+        1.2408492547000338e-05,
+        1.6262234669109677e-05,
+        3.524122350339328e-05,
+        4.4058630938899336e-05,
+        2.6053389990158896e-05,
+        8.610295952270075e-06,
+        1.3317165362511807e-05,
+        5.687232182365299e-06,
+        6.005810240627303e-06,
+        7.797350681856309e-06,
+        1.471871169157851e-05,
+        2.218686116975508e-05,
+        1.539841277074571e-05,
+        5.429554489900481e-06,
+        5.239414546115686e-06,
+        1.2541855164358156e-05,
+        1.797447298751941e-05,
+        4.44571732556422e-05,
+        7.774065493944446e-05,
+        8.776325073744133e-05,
+        6.395004427937323e-05,
+        1.813522689895931e-05,
+        1.1325149533443808e-05,
+        1.1691487861415254e-05,
+        1.7912659576828797e-05,
+        4.2495361374819824e-05,
+        8.701577515749095e-05,
+        7.616178116653798e-05,
+        4.445618063286024e-05,
+        1.5849246127702095e-05,
+        1.1886958354456214e-05,
+        6.468229584047787e-06,
+        6.314139605788021e-06,
+        7.5315129002762035e-06,
+        3.355530236936539e-05,
+        2.976292696456471e-05,
+        1.1033867459247651e-05,
+        5.947428830164311e-06,
+        6.515881440281126e-06
+      ]
+    }
+  },
+  "acoustic": {
+    "censored": true,
+    "p_bound": 2.9325627444723695e-07,
+    "at_upper": {
+      "value": 0.7464228464865668,
+      "direction": [
+        0.9999999999999983,
+        -5.9007795630886165e-08,
+        -7.588422911033736e-11
+      ],
+      "dense_min": 0.7464228464865672,
+      "directions": 80026,
+      "local_starts": [
+        {
+          "value": 0.746422846486567,
+          "direction": [
+            0.9999999999999944,
+            -1.057938033961938e-07,
+            -2.180147029335289e-10
+          ],
+          "success": true
+        },
+        {
+          "value": 0.7464228467396751,
+          "direction": [
+            -2.0955734785667022e-10,
+            1.7049121650907184e-09,
+            1.0
+          ],
+          "success": true
+        },
+        {
+          "value": 0.7464228464865668,
+          "direction": [
+            0.9999999999999983,
+            -5.9007795630886165e-08,
+            -7.588422911033736e-11
+          ],
+          "success": true
+        },
+        {
+          "value": 0.746422846486567,
+          "direction": [
+            -0.999999999999791,
+            -6.465966253171549e-07,
+            -8.64696053830872e-10
+          ],
+          "success": true
+        },
+        {
+          "value": 0.746422846486567,
+          "direction": [
+            0.9999999999999921,
+            1.2455090008379056e-07,
+            -1.8535830029790286e-10
+          ],
+          "success": true
+        },
+        {
+          "value": 0.7464228464865668,
+          "direction": [
+            -0.9999999999999991,
+            -4.353835144283673e-08,
+            -1.0968303255707747e-10
+          ],
+          "success": true
+        },
+        {
+          "value": 0.746422846486567,
+          "direction": [
+            0.9999999999998384,
+            5.684931053468195e-07,
+            -6.109158453084361e-11
+          ],
+          "success": true
+        },
+        {
+          "value": 0.7464228464865669,
+          "direction": [
+            -0.9999999999999998,
+            -1.754749310945347e-08,
+            4.951326116806155e-10
+          ],
+          "success": true
+        },
+        {
+          "value": 0.746422846486567,
+          "direction": [
+            -0.9999999999999909,
+            1.346162925146434e-07,
+            5.8735828973208e-10
+          ],
+          "success": true
+        },
+        {
+          "value": 0.7464228464865671,
+          "direction": [
+            0.999999999999739,
+            7.227191296856471e-07,
+            -2.9577168521694617e-10
+          ],
+          "success": true
+        },
+        {
+          "value": 0.7464228464865669,
+          "direction": [
+            -0.9999999999999806,
+            -1.9744798415786524e-07,
+            -9.12971201156866e-12
+          ],
+          "success": true
+        },
+        {
+          "value": 0.746422846486567,
+          "direction": [
+            0.9999999999999314,
+            3.7034133669486956e-07,
+            3.6030967884519144e-10
+          ],
+          "success": true
+        }
+      ]
+    }
+  },
+  "optical_cluster_solver_modes": 1,
+  "active_point": null,
+  "stages": [
+    {
+      "level": 2,
+      "total_unique_nonzero": 7,
+      "new_inertia_tests": 7,
+      "negative_points": 0,
+      "before": 2.932855887358313e-07,
+      "after": 2.932855887358313e-07,
+      "relative_drop": 0.0
+    },
+    {
+      "level": 4,
+      "total_unique_nonzero": 35,
+      "new_inertia_tests": 28,
+      "negative_points": 0,
+      "before": 2.932855887358313e-07,
+      "after": 2.932855887358313e-07,
+      "relative_drop": 0.0
+    },
+    {
+      "level": 8,
+      "total_unique_nonzero": 259,
+      "new_inertia_tests": 224,
+      "negative_points": 0,
+      "before": 2.932855887358313e-07,
+      "after": 2.932855887358313e-07,
+      "relative_drop": 0.0
+    }
+  ],
+  "grid_convergence_pass": true,
+  "schur_min_below_first": 0.7464228602836935,
+  "schur_iterations": {
+    "0.0": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "0.0002646813444451717": [
+      32,
+      30,
+      24,
+      30,
+      32,
+      26,
+      24,
+      26,
+      32
+    ],
+    "0.0002646813315653904": [
+      32,
+      30,
+      24,
+      30,
+      32,
+      26,
+      24,
+      26,
+      32
+    ]
+  },
+  "grid_exclusion_pass": true,
+  "first": {
+    "pressure": 2.932855887358313e-07,
+    "kind": "free_cell",
+    "k": null,
+    "mode_class": "core",
+    "mode": {
+      "patch_energy_fraction": 0.9682449266608627,
+      "patch_cell_energy_fraction": 0.9281290682494967,
+      "core_energy_fraction": 0.7863606684455304,
+      "boundary_energy_fraction": 0.20114554922054256,
+      "matrix_far_energy_fraction": 0.012493782333927115,
+      "participation_fraction": 0.04566412990046546,
+      "energy_ipr": 0.04277153652674967,
+      "macro_elastic_fraction": 4.869468907998121e-08,
+      "location": "patch-interior",
+      "tile_energy": [
+        7.087482162358026e-06,
+        5.897781274245991e-06,
+        4.193350413748039e-06,
+        3.449548188315368e-05,
+        3.266110957321047e-05,
+        8.24076521888564e-06,
+        5.1793002645181536e-06,
+        7.052577905277134e-06,
+        1.0764248689517876e-05,
+        1.0076163207578726e-05,
+        1.3341210214586206e-05,
+        6.290913435546793e-05,
+        4.4061096752238834e-05,
+        2.475418946681858e-05,
+        1.1161834800377587e-05,
+        1.208574371955503e-05,
+        1.373346819515538e-05,
+        1.3526334024939173e-05,
+        2.2541228742487628e-05,
+        5.987720952061164e-05,
+        5.201926231642805e-05,
+        3.6361198387103084e-05,
+        1.4521820330558103e-05,
+        1.3040445840054213e-05,
+        1.1858671034306464e-05,
+        1.0694324993829467e-05,
+        1.8849029360258604e-05,
+        3.9679780712323434e-05,
+        3.645043797321892e-05,
+        3.537058742375024e-05,
+        1.0861487930774821e-05,
+        1.1168352084002367e-05,
+        7.469830093681153e-06,
+        5.517879712110943e-06,
+        5.459767628743012e-06,
+        2.3459096591529873e-05,
+        2.387475472353588e-05,
+        8.61615593466885e-06,
+        5.262975678150009e-06,
+        7.287547254965793e-06,
+        1.4459367538960404e-05,
+        1.3543192463109212e-05,
+        1.4885528560497017e-05,
+        3.71063977312651e-05,
+        4.929985710833474e-05,
+        2.745225076427557e-05,
+        8.916471239194717e-06,
+        1.3207883303050983e-05,
+        1.713927436180457e-05,
+        1.3814126993165977e-05,
+        1.0738647193870152e-05,
+        3.7674444345437024e-05,
+        4.50905309037906e-05,
+        1.899059286991418e-05,
+        9.723323185064307e-06,
+        1.526508116861661e-05,
+        1.2659265108098179e-05,
+        1.0553432909538853e-05,
+        9.95007256017453e-06,
+        6.001106674508058e-05,
+        6.343606409633252e-05,
+        2.00161525584603e-05,
+        8.39104587839323e-06,
+        1.2284830377498038e-05,
+        1.262983629935758e-05,
+        1.1728885089737014e-05,
+        2.0418983928866764e-05,
+        5.6678001005614525e-05,
+        5.820875715165419e-05,
+        2.8385016842544703e-05,
+        9.554153505259783e-06,
+        1.0676343223950669e-05,
+        4.503241220061845e-06,
+        8.739327830487138e-06,
+        2.616316834075679e-05,
+        6.32780984000316e-05,
+        4.973269754810775e-05,
+        1.9069343695390148e-05,
+        8.68739501650493e-06,
+        4.566817917584115e-06,
+        1.1594256821148318e-05,
+        1.990332573156103e-05,
+        7.37494332218918e-05,
+        0.000956004685801269,
+        0.0006518337549473063,
+        9.373192741195726e-05,
+        2.7635192438190236e-05,
+        1.0982939346513645e-05,
+        1.0312277210076385e-05,
+        1.5755533935783022e-05,
+        5.716261827173836e-05,
+        0.00015828979513992183,
+        0.0005997217662736392,
+        0.00019604717379899234,
+        4.012503610512542e-05,
+        1.2060391851351573e-05,
+        4.941729296858742e-06,
+        8.100076820634925e-06,
+        3.095084188887862e-05,
+        3.0996744587932746e-05,
+        1.582188675869425e-05,
+        1.215680670052496e-05,
+        7.815181962233801e-06,
+        5.1252098316989126e-06,
+        1.2295265158847954e-05,
+        1.0577572681295437e-05,
+        1.7172002438475536e-05,
+        4.31834056016619e-05,
+        3.502602257600786e-05,
+        2.6071802224921158e-05,
+        1.2989433472047856e-05,
+        1.2167140643353928e-05,
+        1.0015035220656842e-05,
+        8.664448571181305e-06,
+        1.64253798963985e-05,
+        2.272042936387073e-05,
+        3.0295356770190343e-05,
+        2.0156682967742885e-05,
+        5.929013710494301e-06,
+        8.707376004136794e-06,
+        9.872040482486927e-06,
+        7.127592647309067e-06,
+        1.0434365697714995e-05,
+        3.9244675325072765e-05,
+        3.266193420898409e-05,
+        1.5150299429796374e-05,
+        9.424242547872942e-06,
+        9.593115646997523e-06,
+        1.3547355664636293e-05,
+        1.3067516774025241e-05,
+        2.6736435421035727e-05,
+        4.39815133381807e-05,
+        6.723337378629167e-05,
+        3.178822679146889e-05,
+        1.2069406853950624e-05,
+        1.3030024066557844e-05,
+        9.347522785848622e-06,
+        1.7393729282571525e-05,
+        6.800474489725969e-05,
+        0.000380890342214114,
+        0.0004151400735582176,
+        0.00011518280246375912,
+        2.9183871457395837e-05,
+        1.2896762508882363e-05,
+        1.641089365494651e-05,
+        2.776634101758355e-05,
+        0.00018384234643123307,
+        0.007452244026209276,
+        0.007204664228472867,
+        0.0004169470627097154,
+        3.813586295944586e-05,
+        1.5673384142234556e-05,
+        2.600743106346727e-05,
+        4.349030109709618e-05,
+        0.0003111200792942549,
+        0.01702121445903776,
+        0.049644475929276836,
+        0.0028041961056620214,
+        5.6671210037660936e-05,
+        2.345315432163872e-05,
+        1.243364967123852e-05,
+        1.721675483422735e-05,
+        0.00010040045454842165,
+        0.006096120042845512,
+        0.008137415866804245,
+        0.0016527317919263615,
+        4.367903126371837e-05,
+        1.2771417660104777e-05,
+        1.2873553901325184e-05,
+        2.1118466540214925e-05,
+        7.754732960239011e-05,
+        0.0005798555737098155,
+        0.0007548639149145433,
+        0.00015633429545455733,
+        3.46103962578667e-05,
+        1.3997900586793977e-05,
+        1.4932702382537967e-05,
+        1.2291428659746477e-05,
+        1.979550825375012e-05,
+        4.371558711610357e-05,
+        5.3065531649914455e-05,
+        2.6203544952968178e-05,
+        1.643694371996088e-05,
+        1.5395344344998988e-05,
+        1.0846335934241902e-05,
+        9.127717440398713e-06,
+        1.2378336488565553e-05,
+        3.347163455697224e-05,
+        5.389822398719236e-05,
+        1.9670466109443712e-05,
+        8.639602050000153e-06,
+        1.0825601692279936e-05,
+        9.89025132412077e-06,
+        8.896490143814542e-06,
+        1.4730175904943163e-05,
+        3.596314480610916e-05,
+        4.775385000126475e-05,
+        2.8839891883024502e-05,
+        9.876413424158665e-06,
+        1.0960942604007465e-05,
+        9.47320182627209e-06,
+        2.0200080032682e-05,
+        8.081599818036605e-05,
+        0.00023809676172776868,
+        0.00022142522029117338,
+        6.896486602794213e-05,
+        2.0052561637944116e-05,
+        9.406381497668531e-06,
+        2.486739295705646e-05,
+        3.6732816067518486e-05,
+        0.0005134160318529562,
+        0.03070512882647885,
+        0.03421495101208503,
+        0.0008112455771224008,
+        6.474305903004325e-05,
+        2.4700275821181657e-05,
+        1.065483520251759e-05,
+        2.285316215141516e-05,
+        0.0008275106164847327,
+        0.0420419882195751,
+        0.07092314534657523,
+        0.0034687163316293795,
+        4.1775337997123365e-05,
+        1.3525042733960124e-05,
+        1.0855720053767627e-05,
+        2.326950064900324e-05,
+        0.000747954158632074,
+        0.04032012336288725,
+        0.05978316620446071,
+        0.005561556946683636,
+        9.952226782852696e-05,
+        1.0388005879623089e-05,
+        2.4723933530008087e-05,
+        3.638299881151037e-05,
+        0.00017145708016242357,
+        0.008453611743540722,
+        0.03251493534133305,
+        0.002397444520752651,
+        5.707423496345671e-05,
+        2.1195834560228287e-05,
+        9.651543789800349e-06,
+        1.1289025431428691e-05,
+        3.652332746707327e-05,
+        7.305378530712907e-05,
+        0.00014646272303533878,
+        0.00010681627249278798,
+        2.8951379490190633e-05,
+        1.0659564574863103e-05,
+        1.1763566538754397e-05,
+        8.63680778037648e-06,
+        1.3483160308072251e-05,
+        4.8406634216570466e-05,
+        5.7717137230213876e-05,
+        2.426999631679319e-05,
+        1.0703540098868133e-05,
+        1.2113389957003118e-05,
+        7.037554750586232e-06,
+        5.762239078269767e-06,
+        8.56491816189423e-06,
+        2.853555005612325e-05,
+        4.124773098592118e-05,
+        1.1992229551907017e-05,
+        5.2011352549240615e-06,
+        7.1106845156335936e-06,
+        4.9108260420868445e-06,
+        6.629475417896337e-06,
+        1.694515281201246e-05,
+        3.594628163512487e-05,
+        4.4914876520448356e-05,
+        2.3576883623038576e-05,
+        7.31482490860691e-06,
+        5.227003641270228e-06,
+        1.1472604438789637e-05,
+        2.3684459111440945e-05,
+        0.00020466159025146522,
+        0.002830993434496437,
+        0.0038237191602908858,
+        0.00016254393825777263,
+        2.8614058933091708e-05,
+        1.298199358573615e-05,
+        1.839589453554982e-05,
+        2.5454339509657462e-05,
+        0.0010647829299401737,
+        0.032424648643326295,
+        0.07508405974962554,
+        0.003212678344659889,
+        6.358999680980304e-05,
+        1.1787757801489344e-05,
+        5.020543825508636e-06,
+        2.9989632667327446e-05,
+        0.0008508375655363166,
+        0.015841444528847188,
+        0.022487168489196414,
+        0.003365742841851825,
+        0.00011785366199589094,
+        4.9019926451751725e-06,
+        1.830619027596981e-05,
+        2.3356517425642434e-05,
+        0.0008808876758402582,
+        0.023551292736862486,
+        0.0885987432647467,
+        0.0040534495221295425,
+        8.22541986613251e-05,
+        1.5771400176919714e-05,
+        1.1904420325275704e-05,
+        1.673725573625246e-05,
+        6.271021168111186e-05,
+        0.0013187976326984531,
+        0.005186224713635168,
+        0.00033418458834354544,
+        3.845426477328145e-05,
+        1.099527452284462e-05,
+        5.31494448590335e-06,
+        5.8812652848124255e-06,
+        1.841282970227735e-05,
+        3.537920792664399e-05,
+        2.894528480260686e-05,
+        1.2916319606428406e-05,
+        7.247170186855745e-06,
+        6.065393978799141e-06,
+        1.3395029726936786e-05,
+        9.904994083833715e-06,
+        1.4924781944529156e-05,
+        4.9302960271437484e-05,
+        6.890856304976076e-05,
+        2.217482809789426e-05,
+        1.2149486882913459e-05,
+        1.316863723787755e-05,
+        1.2119601246454439e-05,
+        1.0524996326597335e-05,
+        1.5990702773082205e-05,
+        3.375728436917643e-05,
+        6.049406365906323e-05,
+        2.7307014180336147e-05,
+        1.070097687419879e-05,
+        1.1135370368206518e-05,
+        1.1694457159811358e-05,
+        2.1700960185603653e-05,
+        6.886258220477401e-05,
+        0.0003377149435185567,
+        0.00021252132759471217,
+        9.331690489846421e-05,
+        2.5663604957233245e-05,
+        1.315296027604087e-05,
+        2.250159330430554e-05,
+        3.540291929895969e-05,
+        0.0004083760633983183,
+        0.018540836321569807,
+        0.01747323361193567,
+        0.0007121690797065077,
+        6.368747940402507e-05,
+        2.1082698463609675e-05,
+        1.1208208386963452e-05,
+        2.5770708536852747e-05,
+        0.0011793958558739665,
+        0.047180757856432214,
+        0.042508584121693026,
+        0.004835737448139403,
+        5.1737325021712814e-05,
+        1.4991162409530319e-05,
+        1.8092976531081217e-05,
+        3.2912678484696255e-05,
+        0.0008154512491100627,
+        0.03732992026589502,
+        0.045329254020079146,
+        0.0042814508457248695,
+        3.8055217470416526e-05,
+        1.8641852610390157e-05,
+        2.033081998633794e-05,
+        3.182960641256925e-05,
+        0.0002261358034508027,
+        0.006146643831965953,
+        0.012090459751405552,
+        0.0012525225276655526,
+        5.277141034101612e-05,
+        1.977113363792372e-05,
+        1.0320916333934944e-05,
+        1.4828091171132328e-05,
+        4.034351767697652e-05,
+        0.00010093882251519438,
+        7.485235986915542e-05,
+        7.554489786552994e-05,
+        2.4677994752571406e-05,
+        1.3968220798299438e-05,
+        1.745787138411382e-05,
+        1.3134642067280972e-05,
+        1.263190914081242e-05,
+        4.430433274824916e-05,
+        5.335693046483764e-05,
+        2.097734725603285e-05,
+        1.210522117114771e-05,
+        1.6815170394016758e-05,
+        9.058786218232695e-06,
+        5.653377934497064e-06,
+        1.3797930528710802e-05,
+        3.898749489915684e-05,
+        2.329973746967751e-05,
+        2.005189280404185e-05,
+        1.0074228346415885e-05,
+        9.27838308062686e-06,
+        1.5002204139295887e-05,
+        1.3763411080079531e-05,
+        1.6504459443512318e-05,
+        2.9887655140037174e-05,
+        4.514377024740241e-05,
+        2.2935713042352427e-05,
+        1.0371546043109796e-05,
+        1.3338657140862982e-05,
+        9.889134245638875e-06,
+        1.9021911965646005e-05,
+        6.95020152758088e-05,
+        9.068034150210054e-05,
+        5.653083780316303e-05,
+        4.413030827044229e-05,
+        1.3595769502885908e-05,
+        9.141533234715583e-06,
+        8.771852439492693e-06,
+        2.523135526477381e-05,
+        0.00010871636860423663,
+        0.00044959422378198875,
+        0.0008421523861066544,
+        0.00011415077136957723,
+        2.437824991652409e-05,
+        1.0698915892434733e-05,
+        1.9923734935516872e-05,
+        3.3960369210976333e-05,
+        0.0003463432316107047,
+        0.00879701746695833,
+        0.010923473139638123,
+        0.0008208200962961742,
+        5.828273859909658e-05,
+        2.059177951856164e-05,
+        5.658812073299178e-06,
+        1.2878363778758191e-05,
+        5.0339483630839864e-05,
+        0.0003610397889442735,
+        0.0004781788054363669,
+        4.6828657170552154e-05,
+        1.9251777404719177e-05,
+        6.741675382939224e-06,
+        1.128366054904452e-05,
+        1.2916922026934564e-05,
+        3.209058755621792e-05,
+        7.68328999182578e-05,
+        6.825734394689541e-05,
+        4.686474141739663e-05,
+        2.103097779290718e-05,
+        1.1692806065743371e-05,
+        1.1825263156211905e-05,
+        9.902107908634984e-06,
+        1.0651448416597596e-05,
+        5.609309350683955e-05,
+        6.215889500246684e-05,
+        1.8882631158458485e-05,
+        7.975325972395746e-06,
+        1.1752951123585094e-05,
+        1.047809826058424e-05,
+        9.7263353928191e-06,
+        1.0583698406190108e-05,
+        3.53085546976458e-05,
+        4.217742493353809e-05,
+        1.951402754889038e-05,
+        6.8086733141675695e-06,
+        9.597105942317168e-06,
+        1.1385555776286823e-05,
+        9.090550704480894e-06,
+        1.1413722933800855e-05,
+        2.974315857989008e-05,
+        3.4983055762719685e-05,
+        1.4424641728959937e-05,
+        7.709248429622496e-06,
+        1.0444822580334262e-05,
+        1.4343059715778908e-05,
+        1.2408492547000338e-05,
+        1.6262234669109677e-05,
+        3.524122350339328e-05,
+        4.4058630938899336e-05,
+        2.6053389990158896e-05,
+        8.610295952270075e-06,
+        1.3317165362511807e-05,
+        5.687232182365299e-06,
+        6.005810240627303e-06,
+        7.797350681856309e-06,
+        1.471871169157851e-05,
+        2.218686116975508e-05,
+        1.539841277074571e-05,
+        5.429554489900481e-06,
+        5.239414546115686e-06,
+        1.2541855164358156e-05,
+        1.797447298751941e-05,
+        4.44571732556422e-05,
+        7.774065493944446e-05,
+        8.776325073744133e-05,
+        6.395004427937323e-05,
+        1.813522689895931e-05,
+        1.1325149533443808e-05,
+        1.1691487861415254e-05,
+        1.7912659576828797e-05,
+        4.2495361374819824e-05,
+        8.701577515749095e-05,
+        7.616178116653798e-05,
+        4.445618063286024e-05,
+        1.5849246127702095e-05,
+        1.1886958354456214e-05,
+        6.468229584047787e-06,
+        6.314139605788021e-06,
+        7.5315129002762035e-06,
+        3.355530236936539e-05,
+        2.976292696456471e-05,
+        1.1033867459247651e-05,
+        5.947428830164311e-06,
+        6.515881440281126e-06
+      ]
+    }
+  },
+  "predicted_over_actual": 1.024053047447831,
+  "relative_change": -0.02348808736791186,
+  "numerically_tied_branches": [
+    "Gamma",
+    "free_cell",
+    "Gamma",
+    "free_cell"
+  ],
+  "extra_start_relative_spreads": {
+    "Gamma": 6.217248937900877e-15,
+    "free_cell": 1.5543122344752192e-15,
+    "-0.0015778331,0.0001974898,-0.0048747283": 3.3306690738754696e-15,
+    "-0.1108101690,0.1130186830,-0.0221570133": 7.327471962526033e-15
+  },
+  "extra_start_pass": true,
+  "post_grid_relative_drop": 0.0,
+  "search_pass": true,
+  "max_residual": 4.0417490948147343e-11,
+  "symmetry": {
+    "sector": "invariant",
+    "projector_eigenvalues": [
+      0.9999999999999941
+    ],
+    "critical_dimension": 1,
+    "subspace_closure_defect": 5.167809617516987e-13,
+    "prediction": "smooth crossover",
+    "loads": [
+      2.9328558873583095e-07,
+      2.969661738880904e-07,
+      2.9767834657045306e-07,
+      2.9896092143180493e-07,
+      2.999641472527832e-07,
+      3.011206822975549e-07,
+      3.0149505001767973e-07,
+      3.043139989771622e-07
+    ],
+    "eigen_residuals": [
+      2.7186207001512416e-12,
+      1.6775459510563047e-12,
+      1.4844376690184178e-12,
+      1.6257388240705152e-12,
+      3.7984101371074804e-12,
+      3.414499927114964e-12,
+      1.3514195743695743e-12,
+      2.773417524151831e-12
+    ],
+    "group_order": 4,
+    "group_audit": {
+      "parent_rotations": 12,
+      "accepted": 4,
+      "rejected": {
+        "center not a graph site symmetry": 8
+      }
+    },
+    "kind": "free_cell",
+    "reference_pressure": 2.932855887358313e-07
+  }
+}

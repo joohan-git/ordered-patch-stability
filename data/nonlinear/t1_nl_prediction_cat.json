@@ -1,0 +1,45 @@
+{
+  "net": "cat",
+  "condition": "B",
+  "tag": "B_cat_L8_d4",
+  "L": 8,
+  "div": 4,
+  "Rf": 0.34,
+  "rin": 0.02,
+  "rout": 0.04,
+  "shape": "sphere",
+  "graph": "web",
+  "parent_tag": "B_cat_L8_d2",
+  "mesh_boundary": false,
+  "nonlinear": true,
+  "classification": {
+    "full_fraction": 0.0,
+    "first_kind": "free_cell",
+    "k": "null",
+    "acoustic_tie": false,
+    "source": "t1_nl_reference_cat.json",
+    "graph": "t1_graph_cat.json"
+  },
+  "protocol": {
+    "pressure_ratios": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.95,
+      0.98,
+      1.0,
+      1.02,
+      1.05,
+      1.1,
+      1.15,
+      1.2,
+      1.25,
+      1.29
+    ]
+  },
+  "forecast_source": "t1_prediction_B_cat_L8_d2.json",
+  "actual_sector_selection": true,
+  "graph_sha256": "6b4ee30af6bd645dbe1db18aa252b194a9a9acd2e21dd860bcaf04ab89d24b37"
+}

@@ -1,0 +1,22 @@
+{
+  "stage": "development on existing r7 data only; no new composite solves",
+  "cases": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "candidates": [
+    "r7 sphere plus mean-stress conversion",
+    "periodic constant-polarization sphere Hill tensor with continuum tail and Parseval normalization"
+  ],
+  "cutoffs": [
+    24,
+    40,
+    64
+  ],
+  "angular_order": 256,
+  "selection": "Compare transfer tensors, not new-net onsets; freeze final predictor before new nets",
+  "interpretation": "Periodic Hill is a Galerkin approximation, not an exact solution of the heterogeneous continuum or beam composite"
+}

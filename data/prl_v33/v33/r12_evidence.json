@@ -1,0 +1,401 @@
+{
+  "sources": {},
+  "ledger": [
+    {
+      "label": "Bridge population, primary correlation, class separation and costs",
+      "values": {
+        "bridge": {
+          "n": 64,
+          "expected": 64,
+          "failed": [],
+          "censored": 4,
+          "minimum_failure_cases": 0,
+          "spearman_rho": -0.47257326007326,
+          "spearman_p": 8.05086920418554e-05,
+          "classes": {
+            "A": {
+              "n": 24,
+              "median_Q": 2.3131284699796084,
+              "median_wR": 0.056049049146939735,
+              "median_well": 0.013324693063912613,
+              "spearman_rho": -0.5939130434782608,
+              "spearman_p": 0.002214343550987703
+            },
+            "B": {
+              "n": 36,
+              "median_Q": 1.9560418088783547,
+              "median_wR": 0.46140889617041947,
+              "median_well": 0.09836441859393155,
+              "spearman_rho": -0.4918918918918919,
+              "spearman_p": 0.0023113104860424142
+            },
+            "O": {
+              "n": 4,
+              "median_Q": 2.8070406761463707,
+              "median_wR": 0.26569787972925657,
+              "median_well": 0.08181198340724252,
+              "spearman_rho": -0.39999999999999997,
+              "spearman_p": 0.6000000000000001
+            }
+          },
+          "kruskal_H": 4.477123397435889,
+          "kruskal_p": 0.10661173395131655,
+          "gates": {
+            "coverage": true,
+            "censor_limit": true,
+            "consistent_minima": true,
+            "correlation": false,
+            "class_order": false,
+            "class_kruskal": false
+          },
+          "passed": false,
+          "helper_hashes": {},
+          "radius_correction_cases": [
+            {
+              "net": "sus",
+              "old_R": 2.250861318476333,
+              "equal_volume_R": 2.8359075555424598,
+              "old_wR": 0.01885133249429457,
+              "wR": 0.02375119062812895
+            },
+            {
+              "net": "smk",
+              "old_R": 2.158796582559678,
+              "equal_volume_R": 2.719913256808054,
+              "old_wR": 1.5951579615765774,
+              "wR": 2.0097730936977274
+            },
+            {
+              "net": "dmc",
+              "old_R": 4.1892827404965205,
+              "equal_volume_R": 5.278165508712847,
+              "old_wR": 0.2854436313705591,
+              "wR": 0.35963643972219994
+            },
+            {
+              "net": "roa",
+              "old_R": 1.0917952733449439,
+              "equal_volume_R": 1.3755758470630217,
+              "old_wR": 0.011235201301829433,
+              "wR": 0.014155466619981186
+            },
+            {
+              "net": "zll",
+              "old_R": 2.159015639537056,
+              "equal_volume_R": 2.7201892513049786,
+              "old_wR": 0.028134163924740902,
+              "wR": 0.03544682534997402
+            },
+            {
+              "net": "sma",
+              "old_R": 2.1587420126925156,
+              "equal_volume_R": 2.719844503083726,
+              "old_wR": 0.13336473099678323,
+              "wR": 0.16802903189641447
+            }
+          ]
+        },
+        "verification": {
+          "all_64_records_verified": true,
+          "unchanged_inputs": 193,
+          "spearman": [
+            -0.47257326007326,
+            8.05086920418554e-05
+          ],
+          "kruskal": [
+            4.477123397435889,
+            0.10661173395131655
+          ],
+          "censored": [
+            {
+              "net": "diq",
+              "mode": "A",
+              "censor": "right",
+              "wR": 10.964825243630694
+            },
+            {
+              "net": "ecu",
+              "mode": "A",
+              "censor": "right",
+              "wR": 10.880084472911893
+            },
+            {
+              "net": "tsa",
+              "mode": "A",
+              "censor": "right",
+              "wR": 27.199729472289206
+            },
+            {
+              "net": "vcx",
+              "mode": "A",
+              "censor": "right",
+              "wR": 12.959987838750877
+            }
+          ],
+          "dof_range": [
+            54,
+            288
+          ],
+          "radius_in_strut_units": [
+            1.3755758470630215,
+            9.472296833881083
+          ],
+          "max_fast_operator_difference": 1.0981426878942102e-09,
+          "total_probes": 28346,
+          "no_main_figure": true
+        }
+      },
+      "sources": [
+        "l1d_summary.json",
+        "l1d_verification.json",
+        "l1d_widths.csv",
+        "l1d_case_*.json"
+      ],
+      "scope": "All 64 domain-controlled rows; prescribed combined equal-volume radius. No threshold/reference/Q/label changed. Four censored widths retained. Correlation and both class criteria fail; no main panel."
+    },
+    {
+      "label": "Bridge pressure band, rays and normalization",
+      "values": {
+        "pressure_band": 1.1,
+        "transverse_rays": 16,
+        "zone_center_rays": 26,
+        "ray_log_points": 25,
+        "ray_interval": [
+          0.0001,
+          4
+        ],
+        "bisections": 12,
+        "acoustic_reference_carrier": 1,
+        "pass_rho": -0.5,
+        "pass_p": 0.01,
+        "class_p": 0.05
+      },
+      "sources": [
+        "l1d_protocol.md",
+        "l1d_protocol.sha256",
+        "l1d_bridge_executed.py"
+      ],
+      "scope": "Prospective settings. Acoustic w=tangent(cone half-angle)/mean_strut_length uses a unit-carrier convention, not a carrier-independent physical cone width."
+    },
+    {
+      "label": "Two/four elements, equal-volume radius and geometry",
+      "values": {
+        "benchmark_elements_per_strut": 2,
+        "mesh_and_nonlinear_elements_per_strut": 4,
+        "R_over_hmin": 2.72,
+        "box_cells": 8,
+        "R_over_smallest_box_height": 0.34,
+        "F_component_factor": 0.7937005259840998
+      },
+      "sources": [
+        "body_prl/supplement.tex: S1/S3",
+        "t1_prediction_*.json:div,R,L",
+        "t2_prediction_*.json:div,R,L",
+        "l1d_radius_correction.py"
+      ],
+      "scope": "Definition at first use. Equal-volume radius refers to total soft-domain volume; F splits it into two balls. The 0.34 ratio follows exactly from the specified L=8 geometry."
+    },
+    {
+      "label": "gpu refined minimum and positivity diagnostics",
+      "values": {
+        "eta": 0.00017438318969605123,
+        "ratio": 1.0086522101970916,
+        "coarse_bracket": [
+          1.0053316212993313,
+          1.0122945542169763
+        ],
+        "eigenpair_relative_residual": 1.7144393424492897e-12,
+        "equilibrium_residual": 1.0123753485343888e-13,
+        "eigensolver_tolerance": 2e-09,
+        "volume_minimizer_tolerance": 1e-11
+      },
+      "sources": [
+        "t1_nl_gpu_L8_d4_a2.json:eta_minimum,rows",
+        "t1_nonlinear_paths.py:64-66,169"
+      ],
+      "scope": "Numerical evidence in the checked sectors, not a proof over all unsampled Bloch vectors or an absolute eigenvalue-error bound."
+    },
+    {
+      "label": "uom unresolved tangent loss",
+      "values": {
+        "relative_shift": 0.028362100402355095,
+        "pressure_ratio": 1.028362100402355,
+        "classification": "true tangent loss: classification requires critical symmetry and pressure-slope checks"
+      },
+      "sources": [
+        "t2_nl_uom_L8_d4.json"
+      ],
+      "scope": "The existing +2.836% table value is retained and explained. The loss is located; critical symmetry and pressure-slope checks are required for its classification."
+    },
+    {
+      "label": "Direct angular profiles and corrected acoustic direction",
+      "values": {
+        "n0": [
+          -0.524396166481235,
+          -0.7072781217540461,
+          0.4740952637053584
+        ],
+        "physical_q": 0.05,
+        "profile": [
+          0.02,
+          1.3883568979883043,
+          1.261065058065496
+        ],
+        "angular_principal_coefficients": [
+          465.40185567763075,
+          1154.0609423429958
+        ]
+      },
+      "sources": [
+        "reviewer/wavepacket/a2_landscape.json",
+        "reviewer/wavepacket/a2_landscape.py:18-26"
+      ],
+      "scope": "The 0.02-radian direct profiles use an orthonormal transverse basis, not the principal directions of the local Hessian. Their 1.26-1.39 range is therefore not substitution into the two principal quadratic coefficients."
+    },
+    {
+      "label": "Tube correction coefficient rounded to nearest integer",
+      "values": {
+        "minimum": 1511.7646889802643,
+        "maximum": 1548.4616303443909,
+        "reported": [
+          1512,
+          1548
+        ]
+      },
+      "sources": [
+        "reviewer/wavepacket/a6_scan_ncj_Zpool.json",
+        "reviewer/wavepacket/a8_zpoint.json"
+      ],
+      "scope": "1512-1548 is an approximate coefficient range, not an outward-rounded upper-bound interval. The actual pressure upper bounds remain rounded outward."
+    },
+    {
+      "label": "Archived-source ncj finite-window intercept and optical mode",
+      "values": {
+        "finite_window_intercept": 2.274771,
+        "optical": 2.2664480147377994,
+        "relative_excess_pct": 0.36722595038931605,
+        "K_cosines": {
+          "6": 0.9873910922762249,
+          "10": 0.9953377188508054
+        }
+      },
+      "sources": [
+        "body_prl/v28_shortwave.tex:Table S13",
+        "reviewer/wavepacket/a5_trials_R6.json",
+        "reviewer/wavepacket/a5_trials_R10.json"
+      ],
+      "scope": "Corrects the inactive body_prl/sm_transfer.tex source. Its 2.275 fit is about 0.4% above the zone-center optical level; it is not an asymptote. Historical archive documents retain their original contents."
+    },
+    {
+      "label": "Scope of inertia, bounds, acoustic coefficient and length units",
+      "values": {
+        "gates": {
+          "ncj6": {
+            "root": 2.3365470451217623,
+            "dof": 39216,
+            "inertia_counts": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              2,
+              4,
+              8
+            ],
+            "max_bloch_residual": 1.609599258338631e-09
+          },
+          "ncj10": {
+            "root": 2.292133269315846,
+            "dof": 182184,
+            "inertia_counts": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              2,
+              4,
+              8
+            ],
+            "max_bloch_residual": 1.6181680187735251e-09
+          },
+          "oof6": {
+            "root": 2.194537754682344,
+            "dof": 33870,
+            "inertia_counts": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              2,
+              4,
+              8
+            ],
+            "max_bloch_residual": 4.4671145076794786e-10
+          }
+        },
+        "bounds": {
+          "ncj40": 2.2028553710097976,
+          "ncj100": 1.3924642128210056,
+          "oof50": 1.7350040290158701
+        },
+        "estimated_regimes": {
+          "optical": [
+            2.2664480147377994,
+            2.5
+          ],
+          "Z": [
+            1.2410450842933483,
+            1500.0
+          ],
+          "cone": [
+            1.0,
+            80.0
+          ],
+          "optical_Z_cross": 38.215200139770396,
+          "Z_cone_cross": 311.9390221319645,
+          "status": "Estimated envelopes, not exact large-ball roots"
+        },
+        "mean_strut_units": {
+          "ncj": {
+            "mean_length": 1.0,
+            "minimum": 0.9998083777579817,
+            "maximum": 1.0001481725344115
+          },
+          "oof": {
+            "mean_length": 1.0,
+            "minimum": 0.9999494759685614,
+            "maximum": 1.000043278308013
+          }
+        }
+      },
+      "sources": [
+        "reviewer/wavepacket/a1_gates_*.json",
+        "reviewer/wavepacket/a11_final_checks.json",
+        "reviewer/wavepacket/a6_scan_*pool.json",
+        "r7_graph_manifest.json"
+      ],
+      "scope": "Inertia only for ncj radii 6/10 and oof 6. Direct large-radius element-sum check only ncj 40. 80/rho is an envelope estimate, not a rigorous asymptote. Both graphs use mean-strut normalization."
+    },
+    {
+      "label": "Unchanged benchmark and nonlinear counts",
+      "values": {
+        "within5": 46,
+        "within10": 56,
+        "within20": 63,
+        "extended_cube": 59,
+        "mesh_substitution": 55,
+        "nonlinear_resolved": 11,
+        "nonlinear_total": 14
+      },
+      "sources": [
+        "l1c_forecasts.csv",
+        "l1c_verification.json",
+        "r11_number_ledger.json"
+      ],
+      "scope": "No reference pressure, forecast or score changes in this revision. Widths add a separate failed mechanism test."
+    }
+  ]
+}
